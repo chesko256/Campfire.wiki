@@ -12,7 +12,7 @@ Please download and install the SDK that matches the version of Campfire you wan
 
 To install, extract the archive to your Data folder.
 
-> **Important: Make sure to remove any outdated SDK files before upgrading to a newer version of Campfire!** Otherwise, the loose scripts will take priority over the newer scripts in the Campfire BSA file.
+**Important: Make sure to remove any outdated SDK files before upgrading to a newer version of Campfire!** Otherwise, the loose scripts will take priority over the newer scripts in the Campfire BSA file.
 
 ## Campfire Documentation
 
