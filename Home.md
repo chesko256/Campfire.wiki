@@ -31,4 +31,4 @@ To install, extract the archive to your Data folder.
 
 ### Campfire API References
 * [CampUtil API](CampUtil API Reference)
-* [TentSystem API](TentSystem API Reference)
+* TentSystem API
