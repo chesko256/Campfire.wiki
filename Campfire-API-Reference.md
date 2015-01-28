@@ -18,7 +18,7 @@ Alternatively, you can call _CampUtil.FunctionName()_ without importing CampUtil
 
 ## Functions
 
-### <a name="CampUtil_GetPlayerEquippedAmmo"></a><pre>GetPlayerEquippedAmmo</pre>
+### <a name="CampUtil_GetPlayerEquippedAmmo"></a><pre><strong>GetPlayerEquippedAmmo</strong></pre>
 _**Member of:** CampUtil script_
 
 **Description**
@@ -42,7 +42,7 @@ The player's currently equipped ammo.
     Armor PlayerArrows = GetPlayerEquippedAmmo()
 
 ***
-### <a name="CampUtil_GetPlayerEquippedBackpack"></a><pre>GetPlayerEquippedBackpack</pre>
+### <a name="CampUtil_GetPlayerEquippedBackpack"></a><pre><strong>GetPlayerEquippedBackpack</strong></pre>
 _**Member of:** CampUtil script_
 
 **Description**
@@ -70,7 +70,7 @@ The player's currently equipped backpack.
 An Armor item is considered to be a backpack if it is in the \_Camp\_Backpacks FormList.
 
 ***
-### <a name="CampUtil_GetPlayerEquippedBody"></a><pre>GetPlayerEquippedBody</pre>
+### <a name="CampUtil_GetPlayerEquippedBody"></a><pre><strong>GetPlayerEquippedBody</strong></pre>
 _**Member of:** CampUtil script_
 
 **Description**
@@ -92,7 +92,7 @@ None
     Armor PlayerArmor = GetPlayerEquippedBody()
 
 ***
-### <a name="CampUtil_GetPlayerEquippedFeet"></a><pre>GetPlayerEquippedFeet</pre>
+### <a name="CampUtil_GetPlayerEquippedFeet"></a><pre><strong>GetPlayerEquippedFeet</strong></pre>
 _**Member of:** CampUtil script_
 
 **Description**
@@ -116,7 +116,7 @@ The player's currently equipped foot armor.
     Armor PlayerBoots = GetPlayerEquippedFeet()
 
 ***
-### <a name="CampUtil_GetPlayerEquippedHands"></a><pre>GetPlayerEquippedHands</pre>
+### <a name="CampUtil_GetPlayerEquippedHands"></a><pre><strong>GetPlayerEquippedHands</strong></pre>
 _**Member of:** CampUtil script_
 
 **Description**
@@ -140,7 +140,7 @@ The player's currently equipped hand armor.
     Armor PlayerGauntlets = GetPlayerEquippedHands()
 
 ***
-### <a name="CampUtil_GetPlayerEquippedHead"></a><pre>GetPlayerEquippedHead</pre>
+### <a name="CampUtil_GetPlayerEquippedHead"></a><pre><strong>GetPlayerEquippedHead</strong></pre>
 _**Member of:** CampUtil script_
 
 **Description**
@@ -164,7 +164,7 @@ The player's currently equipped head armor.
     Armor PlayerHelm = GetPlayerEquippedHead()
 
 ***
-### <a name="CampUtil_IsPlaceableObject"></a><pre>IsPlaceableObject</pre>
+### <a name="CampUtil_IsPlaceableObject"></a><pre><strong>IsPlaceableObject</strong></pre>
 _**Member of:** CampUtil script_
 
 **Description**
@@ -190,7 +190,7 @@ True if the Form is a Placeable Object, false otherwise.
     endif
 
 ***
-### <a name="CampUtil_IsPlayerPlacingObject"></a><pre>IsPlayerPlacingObject</pre>
+### <a name="CampUtil_IsPlayerPlacingObject"></a><pre><strong>IsPlayerPlacingObject</strong></pre>
 _**Member of:** CampUtil script_
 
 **Description**
@@ -216,7 +216,7 @@ True if the player is currently placing a Placeable Object, false otherwise.
     endif
 
 ***
-### <a name="CampUtil_IsRefInInterior"></a><pre>IsRefInInterior</pre>
+### <a name="CampUtil_IsRefInInterior"></a><pre><strong>IsRefInInterior</strong></pre>
 _**Member of:** CampUtil script_
 
 **Description**
@@ -247,7 +247,7 @@ True if the reference is in an interior or "interior-like" cell, false otherwise
 The standard IsInInterior() function can only return whether or not the current cell is marked as an Interior. There are numerous worldspaces (such as AlftandWorld, Blackreach, BlindCliffCaveWorld, etc) that look and act like interiors, but are set as external worldspaces. This can cause IsInInterior() to return undesirable results. This function takes these known base game (and DLC) worldspaces into account when evaluating the object reference's location.
 
 ***
-### <a name="CampUtil_LegalToCampHere"></a><pre>LegalToCampHere</pre>
+### <a name="CampUtil_LegalToCampHere"></a><pre><strong>LegalToCampHere</strong></pre>
 _**Member of:** CampUtil script_
 
 **Description**
@@ -277,7 +277,7 @@ True if player's location is a legal camping area; false otherwise.
 In Campfire, it is illegal for the player to place Placeable Objects inside houses, other owned buildings (inns, taverns), and within range of / inside settled areas like towns and cities.
 
 ***
-### <a name="CampUtil_PlayerCanPlaceObjects"></a><pre>PlayerCanPlaceObjects</pre>
+### <a name="CampUtil_PlayerCanPlaceObjects"></a><pre><strong>PlayerCanPlaceObjects</strong></pre>
 _**Member of:** CampUtil script_
 
 **Description**
