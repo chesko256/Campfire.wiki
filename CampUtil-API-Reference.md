@@ -15,7 +15,7 @@ Alternatively, you can call `CampUtil.FunctionName()` without importing CampUtil
 * [LegalToCampHere()](#CampUtil_LegalToCampHere)
 * [PlayerCanPlaceObjects()](#CampUtil_PlayerCanPlaceObjects)
 
-***
+
 
 ## Global Functions
 #### <a name="CampUtil_GetPlayerEquippedAmmo"></a>GetPlayerEquippedAmmo()

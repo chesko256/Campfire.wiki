@@ -20,7 +20,7 @@ To install, extract the archive to your Data folder.
 * Compatibility with your Existing Mod
 * Interacting with Campfire
 * Frequently Asked Questions
-
+ 
 ### Campfire Mod Development
 * Overview
 * Creating a simple Placeable Object
