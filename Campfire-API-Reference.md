@@ -26,7 +26,7 @@ _**Member of:** CampUtil script_
 Gets the player's currently equipped ammo.
 
 **Syntax**
-```papyrus
+```php
 
     Ammo function GetPlayerEquippedAmmo() global
 
@@ -52,7 +52,7 @@ _**Member of:** CampUtil script_
 Gets the player's currently equipped backpack.
 
 **Syntax**
-```papyrus
+```php
 
     Armor function GetPlayerEquippedBackpack() global
 
@@ -82,7 +82,7 @@ _**Member of:** CampUtil script_
 Gets the player's currently equipped body armor.
 
 **Syntax**
-```papyrus
+```php
 
     Armor function GetPlayerEquippedBody() global
 
@@ -106,7 +106,7 @@ _**Member of:** CampUtil script_
 Gets the player's currently equipped foot armor.
 
 **Syntax**
-```papyrus
+```php
 
     Armor function GetPlayerEquippedFeet() global
 
@@ -132,7 +132,7 @@ _**Member of:** CampUtil script_
 Gets the player's currently equipped hand armor.
 
 **Syntax**
-```papyrus
+```php
 
     Armor function GetPlayerEquippedHands() global
 
@@ -158,7 +158,7 @@ _**Member of:** CampUtil script_
 Gets the player's currently equipped head armor.
 
 **Syntax**
-```papyrus
+```php
 
     Armor function GetPlayerEquippedHead() global
 
@@ -184,7 +184,7 @@ _**Member of:** CampUtil script_
 Whether or not the Form is a Placeable Object.
 
 **Syntax**
-```papyrus
+```php
 
     bool function IsPlaceableObject(Form akBaseObject) global
 
@@ -212,7 +212,7 @@ _**Member of:** CampUtil script_
 Whether or not the player is currently placing a Placeable Object (tent, etc).
 
 **Syntax**
-```papyrus
+```php
 
     bool function IsPlayerPlacingObject() global
 
@@ -240,7 +240,7 @@ _**Member of:** CampUtil script_
 Whether or not the reference is in an interior cell, or a cell that "looks like" an interior.
 
 **Syntax**
-```papyrus
+```php
 
     bool function IsRefInInterior(ObjectReference akReference) global
 
@@ -273,7 +273,7 @@ _**Member of:** CampUtil script_
 Whether or not the player's current location is considered a legal camping area.
 
 **Syntax**
-```papyrus
+```php
 
     bool function LegalToCampHere(bool abIgnoreSetting = false) global
 
@@ -305,7 +305,7 @@ _**Member of:** CampUtil script_
 Whether or not the player can currently place Placeable Objects (tents, etc).
 
 **Syntax**
-```papyrus
+```php
 
     bool function PlayerCanPlaceObjects(bool abShowMessage = true) global
 
