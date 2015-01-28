@@ -4,7 +4,6 @@ The CampUtil script is the primary way most mods should interact with Campfire a
 Alternatively, you can call _CampUtil.FunctionName()_ without importing CampUtil.
 
 ### Functions
-* [GetAPI](#CampUtil_GetAPI)
 * [GetPlayerEquippedAmmo](#CampUtil_GetPlayerEquippedAmmo)
 * [GetPlayerEquippedBackpack](#CampUtil_GetPlayerEquippedBackpack)
 * [GetPlayerEquippedBody](#CampUtil_GetPlayerEquippedBody)
@@ -19,33 +18,6 @@ Alternatively, you can call _CampUtil.FunctionName()_ without importing CampUtil
 
 ## Functions
 
-### <a name="CampUtil_GetAPI"></a>CampUtil/GetAPI
-
-**Description**
-
-Gets the CampfireAPI script so that its member functions can be called. Generally not used; use CampUtil member functions to interact with the Campfire API instead.
-
-**Syntax**
-
-    CampfireAPI function GetAPI() global
-
-**Parameters**
-
-None
-
-**Return value**
-
-The CampfireAPI script instance.
-
-**Examples**
-
-    CampfireAPI Campfire = GetAPI()
-    if Campfire == none
-            RaiseCampAPIError()
-            return None
-    endif
-
-***
 ### <a name="CampUtil_GetPlayerEquippedAmmo"></a>CampUtil/GetPlayerEquippedAmmo
 
 **Description**
