@@ -27,5 +27,5 @@ To install, extract the archive to your Data folder.
 * Creating a simple Tent
 * More Tent Features
 * Advanced Tent Creation
-* Campfire API Reference
+* [Campfire API Reference](Campfire API Reference)
 * Frequently Asked Questions
