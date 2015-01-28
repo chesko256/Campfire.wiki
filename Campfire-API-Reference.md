@@ -1,7 +1,7 @@
 ## Overview
 The CampUtil script is the primary way most mods should interact with Campfire and contains many helpful functions. To call any of the functions mentioned on this page, download the SDK and in your script include the line:
-	import CampUtil
-Alternatively, you can call <pre>CampUtil.FunctionName()</pre> without importing CampUtil.
+<pre>import CampUtil</pre>
+Alternatively, you can call _CampUtil.FunctionName()_ without importing CampUtil.
 
 ### Functions
 * [GetAPI](#CampUtil_GetAPI)
@@ -39,11 +39,11 @@ The CampfireAPI script instance.
 
 **Examples**
 
-            CampfireAPI Campfire = GetAPI()
-            if Campfire == none
-                    RaiseCampAPIError()
-                    return None
-            endif
+    CampfireAPI Campfire = GetAPI()
+    if Campfire == none
+            RaiseCampAPIError()
+            return None
+    endif
 
 ***
 ### <a name="CampUtil_GetPlayerEquippedAmmo"></a>CampUtil/GetPlayerEquippedAmmo
@@ -66,7 +66,7 @@ The player's currently equipped ammo.
 
 **Examples**
 
-            Armor PlayerArrows = GetPlayerEquippedAmmo()
+    Armor PlayerArrows = GetPlayerEquippedAmmo()
 
 ***
 ### <a name="CampUtil_GetPlayerEquippedBackpack"></a>CampUtil/GetPlayerEquippedBackpack
@@ -89,7 +89,7 @@ The player's currently equipped backpack.
 
 **Examples**
 
-            Armor PlayerBackpack = GetPlayerEquippedBackpack()
+    Armor PlayerBackpack = GetPlayerEquippedBackpack()
 
 **Notes**
 
@@ -114,7 +114,7 @@ None
 
 **Examples**
 
-            Armor PlayerArmor = GetPlayerEquippedBody()
+    Armor PlayerArmor = GetPlayerEquippedBody()
 
 ***
 ### <a name="CampUtil_GetPlayerEquippedFeet"></a>CampUtil/GetPlayerEquippedFeet
@@ -137,7 +137,7 @@ The player's currently equipped foot armor.
 
 **Examples**
 
-            Armor PlayerBoots = GetPlayerEquippedFeet()
+    Armor PlayerBoots = GetPlayerEquippedFeet()
 
 ***
 ### <a name="CampUtil_GetPlayerEquippedHands"></a>CampUtil/GetPlayerEquippedHands
@@ -160,7 +160,7 @@ The player's currently equipped hand armor.
 
 **Examples**
 
-            Armor PlayerGauntlets = GetPlayerEquippedHands()
+    Armor PlayerGauntlets = GetPlayerEquippedHands()
 
 ***
 ### <a name="CampUtil_GetPlayerEquippedHead"></a>CampUtil/GetPlayerEquippedHead
@@ -183,7 +183,7 @@ The player's currently equipped head armor.
 
 **Examples**
 
-            Armor PlayerHelm = GetPlayerEquippedHead()
+    Armor PlayerHelm = GetPlayerEquippedHead()
 
 ***
 ### <a name="CampUtil_IsPlaceableObject"></a>CampUtil/IsPlaceableObject
@@ -206,9 +206,9 @@ True if the Form is a Placeable Object, false otherwise.
 
 **Examples**
 
-            if IsPlaceableObject()
-                    debug.trace("The item is a placeable object.")
-            endif
+    if IsPlaceableObject()
+            debug.trace("The item is a placeable object.")
+    endif
 
 ***
 ### <a name="CampUtil_IsPlayerPlacingObject"></a>CampUtil/IsPlayerPlacingObject
@@ -231,9 +231,9 @@ True if the player is currently placing a Placeable Object, false otherwise.
 
 **Examples**
 
-            if IsPlayerPlacingObject()
-                    debug.trace("The player is placing an object right now!")
-            endif
+    if IsPlayerPlacingObject()
+            debug.trace("The player is placing an object right now!")
+    endif
 
 ***
 ### <a name="CampUtil_IsRefInInterior"></a>CampUtil/IsRefInInterior
@@ -256,10 +256,10 @@ True if the reference is in an interior or "interior-like" cell, false otherwise
 
 **Examples**
 
-            ;Is the box in an interior?
-            if IsRefInInterior(Box)
-                    Debug.Trace("Box is inside!")
-            endif
+    ;Is the box in an interior?
+    if IsRefInInterior(Box)
+            Debug.Trace("Box is inside!")
+    endif
 
 **Notes**
 
@@ -286,9 +286,9 @@ True if player's location is a legal camping area; false otherwise.
 
 **Examples**
 
-      if !LegalToCampHere()
-        debug.trace("We can't stop here. This is bat country.")
-      endif
+    if !LegalToCampHere()
+            debug.trace("We can't stop here. This is bat country.")
+    endif
 
 **Notes**
 
