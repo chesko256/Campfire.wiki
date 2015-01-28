@@ -1,6 +1,6 @@
-Welcome to the Campfire Wiki! Here you will find detailed information on creating Campfire-enabled mods, ensuring compatibility with your own mods, and interacting with Campfire with the provided API.
+Welcome to the Campfire Wiki! Here you will find detailed information on creating Campfire-enabled and compatible mods.
 
-Many types of Campfire Placeable Objects (chairs, bags, barrels, etc) can be easily created by following a step-by-step process in the Creation Kit, without writing any code. Please see the documentation below.
+Many types of Placeable Objects (chairs, bags, barrels, etc) can be easily created by following a step-by-step process in the Creation Kit, without writing any code.
 
 ## Campfire SDK
 
@@ -31,3 +31,4 @@ To install, extract the archive to your Data folder.
 
 ### Campfire API References
 * [CampUtil API](CampUtil API Reference)
+* [TentSystem API](TentSystem API Reference)
