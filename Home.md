@@ -19,6 +19,7 @@ To install, extract the archive to your Data folder.
 ### Existing Mods
 * Compatibility with your Existing Mod
 * Interacting with Campfire
+* Frequently Asked Questions
 
 ### Campfire Mod Development
 * Overview
@@ -27,5 +28,6 @@ To install, extract the archive to your Data folder.
 * Creating a simple Tent
 * More Tent Features
 * Advanced Tent Creation
-* [Campfire API Reference](Campfire API Reference)
-* Frequently Asked Questions
+
+### Campfire API References
+* [CampUtil API](CampUtil API Reference)
