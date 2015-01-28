@@ -18,7 +18,7 @@ Alternatively, you can call _CampUtil.FunctionName()_ without importing CampUtil
 
 ## Functions
 
-### <a name="CampUtil_GetPlayerEquippedAmmo"></a>GetPlayerEquippedAmmo
+### <a name="CampUtil_GetPlayerEquippedAmmo"></a><pre>GetPlayerEquippedAmmo</pre>
 _**Member of:** CampUtil script_
 
 **Description**
@@ -26,11 +26,9 @@ _**Member of:** CampUtil script_
 Gets the player's currently equipped ammo.
 
 **Syntax**
-```php
 
     Ammo function GetPlayerEquippedAmmo() global
 
-```
 **Parameters**
 
 None
@@ -44,7 +42,7 @@ The player's currently equipped ammo.
     Armor PlayerArrows = GetPlayerEquippedAmmo()
 
 ***
-### <a name="CampUtil_GetPlayerEquippedBackpack"></a>GetPlayerEquippedBackpack
+### <a name="CampUtil_GetPlayerEquippedBackpack"></a><pre>GetPlayerEquippedBackpack</pre>
 _**Member of:** CampUtil script_
 
 **Description**
@@ -52,11 +50,9 @@ _**Member of:** CampUtil script_
 Gets the player's currently equipped backpack.
 
 **Syntax**
-```php
 
     Armor function GetPlayerEquippedBackpack() global
 
-```
 **Parameters**
 
 None
@@ -74,7 +70,7 @@ The player's currently equipped backpack.
 An Armor item is considered to be a backpack if it is in the \_Camp\_Backpacks FormList.
 
 ***
-### <a name="CampUtil_GetPlayerEquippedBody"></a>GetPlayerEquippedBody
+### <a name="CampUtil_GetPlayerEquippedBody"></a><pre>GetPlayerEquippedBody</pre>
 _**Member of:** CampUtil script_
 
 **Description**
@@ -82,11 +78,9 @@ _**Member of:** CampUtil script_
 Gets the player's currently equipped body armor.
 
 **Syntax**
-```php
 
     Armor function GetPlayerEquippedBody() global
 
-```
 **Parameters**
 
 None
@@ -98,7 +92,7 @@ None
     Armor PlayerArmor = GetPlayerEquippedBody()
 
 ***
-### <a name="CampUtil_GetPlayerEquippedFeet"></a>GetPlayerEquippedFeet
+### <a name="CampUtil_GetPlayerEquippedFeet"></a><pre>GetPlayerEquippedFeet</pre>
 _**Member of:** CampUtil script_
 
 **Description**
@@ -106,11 +100,9 @@ _**Member of:** CampUtil script_
 Gets the player's currently equipped foot armor.
 
 **Syntax**
-```php
 
     Armor function GetPlayerEquippedFeet() global
 
-```
 **Parameters**
 
 None
@@ -124,7 +116,7 @@ The player's currently equipped foot armor.
     Armor PlayerBoots = GetPlayerEquippedFeet()
 
 ***
-### <a name="CampUtil_GetPlayerEquippedHands"></a>GetPlayerEquippedHands
+### <a name="CampUtil_GetPlayerEquippedHands"></a><pre>GetPlayerEquippedHands</pre>
 _**Member of:** CampUtil script_
 
 **Description**
@@ -132,11 +124,9 @@ _**Member of:** CampUtil script_
 Gets the player's currently equipped hand armor.
 
 **Syntax**
-```php
 
     Armor function GetPlayerEquippedHands() global
 
-```
 **Parameters**
 
 None
@@ -150,7 +140,7 @@ The player's currently equipped hand armor.
     Armor PlayerGauntlets = GetPlayerEquippedHands()
 
 ***
-### <a name="CampUtil_GetPlayerEquippedHead"></a>GetPlayerEquippedHead
+### <a name="CampUtil_GetPlayerEquippedHead"></a><pre>GetPlayerEquippedHead</pre>
 _**Member of:** CampUtil script_
 
 **Description**
@@ -158,11 +148,9 @@ _**Member of:** CampUtil script_
 Gets the player's currently equipped head armor.
 
 **Syntax**
-```php
 
     Armor function GetPlayerEquippedHead() global
 
-```
 **Parameters**
 
 None
@@ -176,7 +164,7 @@ The player's currently equipped head armor.
     Armor PlayerHelm = GetPlayerEquippedHead()
 
 ***
-### <a name="CampUtil_IsPlaceableObject"></a>IsPlaceableObject
+### <a name="CampUtil_IsPlaceableObject"></a><pre>IsPlaceableObject</pre>
 _**Member of:** CampUtil script_
 
 **Description**
@@ -184,11 +172,9 @@ _**Member of:** CampUtil script_
 Whether or not the Form is a Placeable Object.
 
 **Syntax**
-```php
 
     bool function IsPlaceableObject(Form akBaseObject) global
 
-```
 **Parameters**
 
 -   akBaseObject: The base object to check.
@@ -204,7 +190,7 @@ True if the Form is a Placeable Object, false otherwise.
     endif
 
 ***
-### <a name="CampUtil_IsPlayerPlacingObject"></a>IsPlayerPlacingObject
+### <a name="CampUtil_IsPlayerPlacingObject"></a><pre>IsPlayerPlacingObject</pre>
 _**Member of:** CampUtil script_
 
 **Description**
@@ -212,11 +198,9 @@ _**Member of:** CampUtil script_
 Whether or not the player is currently placing a Placeable Object (tent, etc).
 
 **Syntax**
-```php
 
     bool function IsPlayerPlacingObject() global
 
-```
 **Parameters**
 
 None
@@ -232,7 +216,7 @@ True if the player is currently placing a Placeable Object, false otherwise.
     endif
 
 ***
-### <a name="CampUtil_IsRefInInterior"></a>IsRefInInterior
+### <a name="CampUtil_IsRefInInterior"></a><pre>IsRefInInterior</pre>
 _**Member of:** CampUtil script_
 
 **Description**
@@ -240,11 +224,9 @@ _**Member of:** CampUtil script_
 Whether or not the reference is in an interior cell, or a cell that "looks like" an interior.
 
 **Syntax**
-```php
 
     bool function IsRefInInterior(ObjectReference akReference) global
 
-```
 **Parameters**
 
 -   akReference: The object reference to check.
@@ -265,7 +247,7 @@ True if the reference is in an interior or "interior-like" cell, false otherwise
 The standard IsInInterior() function can only return whether or not the current cell is marked as an Interior. There are numerous worldspaces (such as AlftandWorld, Blackreach, BlindCliffCaveWorld, etc) that look and act like interiors, but are set as external worldspaces. This can cause IsInInterior() to return undesirable results. This function takes these known base game (and DLC) worldspaces into account when evaluating the object reference's location.
 
 ***
-### <a name="CampUtil_LegalToCampHere"></a>LegalToCampHere
+### <a name="CampUtil_LegalToCampHere"></a><pre>LegalToCampHere</pre>
 _**Member of:** CampUtil script_
 
 **Description**
@@ -273,11 +255,9 @@ _**Member of:** CampUtil script_
 Whether or not the player's current location is considered a legal camping area.
 
 **Syntax**
-```php
 
     bool function LegalToCampHere(bool abIgnoreSetting = false) global
 
-```
 **Parameters**
 
 -   abIgnoreSetting: Whether or not to ignore Campfire's "Camping Illegal in Settled Areas" setting. If true, returns the legality of the player's current position regardless of the setting.
@@ -297,7 +277,7 @@ True if player's location is a legal camping area; false otherwise.
 In Campfire, it is illegal for the player to place Placeable Objects inside houses, other owned buildings (inns, taverns), and within range of / inside settled areas like towns and cities.
 
 ***
-### <a name="CampUtil_PlayerCanPlaceObjects"></a>PlayerCanPlaceObjects
+### <a name="CampUtil_PlayerCanPlaceObjects"></a><pre>PlayerCanPlaceObjects</pre>
 _**Member of:** CampUtil script_
 
 **Description**
@@ -305,11 +285,9 @@ _**Member of:** CampUtil script_
 Whether or not the player can currently place Placeable Objects (tents, etc).
 
 **Syntax**
-```php
 
     bool function PlayerCanPlaceObjects(bool abShowMessage = true) global
 
-```
 **Parameters**
 
 -   abShowMessage: Whether to show an informative message detailing why the player can't place a Placeable Object right now if returning false.
