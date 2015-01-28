@@ -3,23 +3,22 @@ The `CampUtil` script is the primary way most mods should interact with Campfire
 <pre>import CampUtil</pre>
 Alternatively, you can call `CampUtil.FunctionName()` without importing CampUtil.
 
-### Functions
-* [GetPlayerEquippedAmmo](#CampUtil_GetPlayerEquippedAmmo)
-* [GetPlayerEquippedBackpack](#CampUtil_GetPlayerEquippedBackpack)
-* [GetPlayerEquippedBody](#CampUtil_GetPlayerEquippedBody)
-* [GetPlayerEquippedFeet](#CampUtil_GetPlayerEquippedFeet)
-* [GetPlayerEquippedHands](#CampUtil_GetPlayerEquippedHands)
-* [GetPlayerEquippedHead](#CampUtil_GetPlayerEquippedHead)
-* [IsPlaceableObject](#CampUtil_IsPlaceableObject)
-* [IsPlayerPlacingObject](#CampUtil_IsPlayerPlacingObject)
-* [IsRefInInterior](#CampUtil_IsRefInInterior)
-* [LegalToCampHere](#CampUtil_LegalToCampHere)
-* [PlayerCanPlaceObjects](#CampUtil_PlayerCanPlaceObjects)
+### Global Functions
+* [GetPlayerEquippedAmmo()](#CampUtil_GetPlayerEquippedAmmo)
+* [GetPlayerEquippedBackpack()](#CampUtil_GetPlayerEquippedBackpack)
+* [GetPlayerEquippedBody()](#CampUtil_GetPlayerEquippedBody)
+* [GetPlayerEquippedFeet()](#CampUtil_GetPlayerEquippedFeet)
+* [GetPlayerEquippedHands()](#CampUtil_GetPlayerEquippedHands)
+* [GetPlayerEquippedHead()](#CampUtil_GetPlayerEquippedHead)
+* [IsPlaceableObject()](#CampUtil_IsPlaceableObject)
+* [IsPlayerPlacingObject()](#CampUtil_IsPlayerPlacingObject)
+* [IsRefInInterior()](#CampUtil_IsRefInInterior)
+* [LegalToCampHere()](#CampUtil_LegalToCampHere)
+* [PlayerCanPlaceObjects()](#CampUtil_PlayerCanPlaceObjects)
 
-## Functions
 
 ### <a name="CampUtil_GetPlayerEquippedAmmo"></a>GetPlayerEquippedAmmo()
-_**Member of:** CampUtil script_
+
 
 Gets the player's currently equipped ammo.
 
@@ -41,7 +40,7 @@ The player's currently equipped ammo.
 
 ***
 ### <a name="CampUtil_GetPlayerEquippedBackpack"></a>GetPlayerEquippedBackpack()
-_**Member of:** CampUtil script_
+
 
 Gets the player's currently equipped backpack.
 
@@ -67,7 +66,7 @@ An Armor item is considered to be a backpack if it is in the \_Camp\_Backpacks F
 
 ***
 ### <a name="CampUtil_GetPlayerEquippedBody"></a>GetPlayerEquippedBody()
-_**Member of:** CampUtil script_
+
 
 Gets the player's currently equipped body armor.
 
@@ -89,7 +88,7 @@ The player's currently equipped body armor.
 
 ***
 ### <a name="CampUtil_GetPlayerEquippedFeet"></a>GetPlayerEquippedFeet()
-_**Member of:** CampUtil script_
+
 
 Gets the player's currently equipped foot armor.
 
@@ -111,7 +110,7 @@ The player's currently equipped foot armor.
 
 ***
 ### <a name="CampUtil_GetPlayerEquippedHands"></a>GetPlayerEquippedHands()
-_**Member of:** CampUtil script_
+
 
 Gets the player's currently equipped hand armor.
 
@@ -133,7 +132,7 @@ The player's currently equipped hand armor.
 
 ***
 ### <a name="CampUtil_GetPlayerEquippedHead"></a>GetPlayerEquippedHead()
-_**Member of:** CampUtil script_
+
 
 Gets the player's currently equipped head armor.
 
@@ -155,7 +154,7 @@ The player's currently equipped head armor.
 
 ***
 ### <a name="CampUtil_IsPlaceableObject"></a>IsPlaceableObject()
-_**Member of:** CampUtil script_
+
 
 Whether or not the Form is a Placeable Object.
 
@@ -179,7 +178,7 @@ True if the Form is a Placeable Object, false otherwise.
 
 ***
 ### <a name="CampUtil_IsPlayerPlacingObject"></a>IsPlayerPlacingObject()
-_**Member of:** CampUtil script_
+
 
 Whether or not the player is currently placing a Placeable Object (tent, etc).
 
@@ -203,7 +202,7 @@ True if the player is currently placing a Placeable Object, false otherwise.
 
 ***
 ### <a name="CampUtil_IsRefInInterior"></a>IsRefInInterior()
-_**Member of:** CampUtil script_
+
 
 Whether or not the reference is in an interior cell, or a cell that "looks like" an interior.
 
@@ -232,7 +231,7 @@ The standard IsInInterior() function can only return whether or not the current 
 
 ***
 ### <a name="CampUtil_LegalToCampHere"></a>LegalToCampHere()
-_**Member of:** CampUtil script_
+
 
 Whether or not the player's current location is considered a legal camping area.
 
@@ -260,7 +259,7 @@ In Campfire, it is illegal for the player to place Placeable Objects inside hous
 
 ***
 ### <a name="CampUtil_PlayerCanPlaceObjects"></a>PlayerCanPlaceObjects()
-_**Member of:** CampUtil script_
+
 
 Whether or not the player can currently place Placeable Objects (tents, etc).
 
