@@ -4,22 +4,22 @@ The `CampUtil` script is the primary way most mods should interact with Campfire
 Alternatively, you can call `CampUtil.FunctionName()` without importing CampUtil.
 
 ### Global Functions
-* [GetPlayerEquippedHead()](#CampUtil_GetPlayerEquippedHead)
-* [GetPlayerEquippedBody()](#CampUtil_GetPlayerEquippedBody)
-* [GetPlayerEquippedHands()](#CampUtil_GetPlayerEquippedHands)
-* [GetPlayerEquippedFeet()](#CampUtil_GetPlayerEquippedFeet)
-* [GetPlayerEquippedBackpack()](#CampUtil_GetPlayerEquippedBackpack)
-* [GetPlayerEquippedAmmo()](#CampUtil_GetPlayerEquippedAmmo)
-* [IsRefInInterior()](#CampUtil_IsRefInInterior)
-* [PlayerCanPlaceObjects()](#CampUtil_PlayerCanPlaceObjects)
-* [IsPlayerPlacingObject()](#CampUtil_IsPlayerPlacingObject)
-* [IsPlaceableObject()](#CampUtil_IsPlaceableObject)
-* [LegalToCampHere()](#CampUtil_LegalToCampHere)
+* [GetPlayerEquippedHead](#CampUtil_GetPlayerEquippedHead)
+* [GetPlayerEquippedBody](#CampUtil_GetPlayerEquippedBody)
+* [GetPlayerEquippedHands](#CampUtil_GetPlayerEquippedHands)
+* [GetPlayerEquippedFeet](#CampUtil_GetPlayerEquippedFeet)
+* [GetPlayerEquippedBackpack](#CampUtil_GetPlayerEquippedBackpack)
+* [GetPlayerEquippedAmmo](#CampUtil_GetPlayerEquippedAmmo)
+* [IsRefInInterior](#CampUtil_IsRefInInterior)
+* [PlayerCanPlaceObjects](#CampUtil_PlayerCanPlaceObjects)
+* [IsPlayerPlacingObject](#CampUtil_IsPlayerPlacingObject)
+* [IsPlaceableObject](#CampUtil_IsPlaceableObject)
+* [LegalToCampHere](#CampUtil_LegalToCampHere)
 
 
 
 ## Global Functions
-#### <a name="CampUtil_GetPlayerEquippedHead"></a>GetPlayerEquippedHead()
+#### <a name="CampUtil_GetPlayerEquippedHead"></a>GetPlayerEquippedHead
 
 Gets the player's currently equipped head armor.
 
@@ -40,7 +40,7 @@ The player's currently equipped head armor.
     Armor PlayerHelm = GetPlayerEquippedHead()
 
 ***
-#### <a name="CampUtil_GetPlayerEquippedBody"></a>GetPlayerEquippedBody()
+#### <a name="CampUtil_GetPlayerEquippedBody"></a>GetPlayerEquippedBody
 
 Gets the player's currently equipped body armor.
 
@@ -61,7 +61,7 @@ The player's currently equipped body armor.
     Armor PlayerArmor = GetPlayerEquippedBody()
 
 ***
-#### <a name="CampUtil_GetPlayerEquippedHands"></a>GetPlayerEquippedHands()
+#### <a name="CampUtil_GetPlayerEquippedHands"></a>GetPlayerEquippedHands
 
 Gets the player's currently equipped hand armor.
 
@@ -82,7 +82,7 @@ The player's currently equipped hand armor.
     Armor PlayerGauntlets = GetPlayerEquippedHands()
 
 ***
-#### <a name="CampUtil_GetPlayerEquippedFeet"></a>GetPlayerEquippedFeet()
+#### <a name="CampUtil_GetPlayerEquippedFeet"></a>GetPlayerEquippedFeet
 
 Gets the player's currently equipped foot armor.
 
@@ -103,7 +103,7 @@ The player's currently equipped foot armor.
     Armor PlayerBoots = GetPlayerEquippedFeet()
 
 ***
-#### <a name="CampUtil_GetPlayerEquippedBackpack"></a>GetPlayerEquippedBackpack()
+#### <a name="CampUtil_GetPlayerEquippedBackpack"></a>GetPlayerEquippedBackpack
 
 Gets the player's currently equipped backpack.
 
@@ -128,7 +128,7 @@ The player's currently equipped backpack.
 An Armor item is considered to be a backpack if it is in the _Camp_Backpacks FormList.
 
 ***
-#### <a name="CampUtil_GetPlayerEquippedAmmo"></a>GetPlayerEquippedAmmo()
+#### <a name="CampUtil_GetPlayerEquippedAmmo"></a>GetPlayerEquippedAmmo
 
 Gets the player's currently equipped ammo.
 
@@ -149,7 +149,7 @@ The player's currently equipped ammo.
     Armor PlayerArrows = GetPlayerEquippedAmmo()
 
 ***
-#### <a name="CampUtil_IsRefInInterior"></a>IsRefInInterior()
+#### <a name="CampUtil_IsRefInInterior"></a>IsRefInInterior
 
 Whether or not the reference is in an interior cell, or a cell that "looks like" an interior.
 
@@ -177,7 +177,7 @@ True if the reference is in an interior or "interior-like" cell, false otherwise
 The standard IsInInterior() function can only return whether or not the current cell is marked as an Interior. There are numerous worldspaces (such as AlftandWorld, Blackreach, BlindCliffCaveWorld, etc) that look and act like interiors, but are set as external worldspaces. This can cause IsInInterior() to return undesirable results. This function takes these known base game (and DLC) worldspaces into account when evaluating the object reference's location.
 
 ***
-#### <a name="CampUtil_PlayerCanPlaceObjects"></a>PlayerCanPlaceObjects()
+#### <a name="CampUtil_PlayerCanPlaceObjects"></a>PlayerCanPlaceObjects
 
 Whether or not the player can currently place Placeable Objects (tents, etc).
 
@@ -218,7 +218,7 @@ Reasons that this function might return false are:
 -   The player is currently transformed into a Vampire Lord or Werewolf.
 
 ***
-#### <a name="CampUtil_IsPlayerPlacingObject"></a>IsPlayerPlacingObject()
+#### <a name="CampUtil_IsPlayerPlacingObject"></a>IsPlayerPlacingObject
 
 Whether or not the player is currently placing a Placeable Object (tent, etc).
 
@@ -241,7 +241,7 @@ True if the player is currently placing a Placeable Object, false otherwise.
     endif
 
 ***
-#### <a name="CampUtil_IsPlaceableObject"></a>IsPlaceableObject()
+#### <a name="CampUtil_IsPlaceableObject"></a>IsPlaceableObject
 
 Whether or not the Form is a Placeable Object.
 
@@ -264,7 +264,7 @@ True if the Form is a Placeable Object, false otherwise.
     endif
 
 ***
-#### <a name="CampUtil_LegalToCampHere"></a>LegalToCampHere()
+#### <a name="CampUtil_LegalToCampHere"></a>LegalToCampHere
 
 Whether or not the player's current location is considered a legal camping area.
 
