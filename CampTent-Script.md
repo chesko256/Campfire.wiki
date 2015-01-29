@@ -1,5 +1,6 @@
 _Extends **_Camp_PlaceableObjectBase**_
 ## Overview
+
 #### Properties
 * [Setting_BedRollScale](#CampTent_Setting_BedRollScale)
 * [RequiredPositionRef_PlayerBed](#CampTent_RequiredPositionRef_PlayerBed)
@@ -39,7 +40,6 @@ _Extends **_Camp_PlaceableObjectBase**_
 #### Inherited Properties
 * [Required_InventoryItem](#CampTent_Required_InventoryItem)
 * [Setting_StartUpRotation](#CampTent_Setting_StartUpRotation)
-
 
 ***
 ### Properties
@@ -291,7 +291,6 @@ Required: The item the player obtains when picking up this object.
 ##### <a name="CampTent_Setting_StartUpRotation"></a>`Float` Setting_StartUpRotation
 
 Optional: The amount, in degrees, to rotate on the Z axis on start-up. 
-
 
 
 

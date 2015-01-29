@@ -1,5 +1,6 @@
 _Extends **CampTent**_
 ## Overview
+
 #### Properties
 * [TentAsset_ClutterActivator1](#CampTent_TentAsset_ClutterActivator1)
 * [TentAsset_ClutterActivator2](#CampTentEx_TentAsset_ClutterActivator2)
@@ -45,7 +46,6 @@ _Extends **CampTent**_
 #### Inherited Properties
 * [Required_InventoryItem](#CampTent_Required_InventoryItem)
 * [Setting_StartUpRotation](#CampTent_Setting_StartUpRotation)
-
 * [Setting_BedRollScale](#CampTent_Setting_BedRollScale)
 * [RequiredPositionRef_PlayerBed](#CampTent_RequiredPositionRef_PlayerBed)
 * [RequiredPositionRef_SitFurniture](#CampTent_RequiredPositionRef_SitFurniture)
@@ -80,7 +80,6 @@ _Extends **CampTent**_
 * [PositionRef_Player_ArmorGauntlets](#CampTent_PositionRef_Player_ArmorGauntlets)
 * [PositionRef_Player_ArmorBoots](#CampTent_PositionRef_Player_ArmorBoots)
 * [PositionRef_CenterObjectOverride](#CampTent_PositionRef_CenterObjectOverride)
-
 
 ***
 ### Properties
@@ -376,7 +375,6 @@ Required: The item the player obtains when picking up this object.
 Optional: The amount, in degrees, to rotate on the Z axis on start-up. 
 
 
-
 ***
 ##### <a name="CampTent_Setting_BedRollScale"></a>`Float` Setting_BedRollScale
 
@@ -612,7 +610,6 @@ Optional: Position reference of player's foot gear.
 ##### <a name="CampTent_PositionRef_CenterObjectOverride"></a>`ObjectReference` PositionRef_CenterObjectOverride
 
 Optional: Set this to specify a different object as the one which all other tent objects "orbit" when rotated. Uses the Shelter or Player Bed if left blank. 
-
 
 
 
