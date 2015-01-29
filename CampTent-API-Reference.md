@@ -1,4 +1,4 @@
-_Extends **_Camp_PlaceableObjectBase**_.
+_Extends **_Camp_PlaceableObjectBase**_
 ## Overview
 #### Properties
 * [Setting_BedRollScale](#CampTent_Setting_BedRollScale)
