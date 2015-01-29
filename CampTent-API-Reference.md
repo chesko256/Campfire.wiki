@@ -1,9 +1,9 @@
 ### Properties
-* [RequiredPositionRef\](#CampTent_RequiredPositionRef\_PlayerBed)
+* [RequiredPositionRef_PlayerBed](#CampTent_RequiredPositionRef_PlayerBed)
 
 
 ## Properties
-#### <a name="CampTent_RequiredPositionRef\_PlayerBed"></a>RequiredPositionRef\_PlayerBed
+#### <a name="CampTent_RequiredPositionRef_PlayerBed"></a>RequiredPositionRef_PlayerBed
 
 Required: The player's bed roll (main interactible) position reference. }
 

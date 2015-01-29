@@ -61,7 +61,7 @@ The player's currently equipped backpack.
 
 **Notes**
 
-An Armor item is considered to be a backpack if it is in the \_Camp\_Backpacks FormList.
+An Armor item is considered to be a backpack if it is in the _Camp_Backpacks FormList.
 
 ***
 #### <a name="CampUtil_GetPlayerEquippedBody"></a>GetPlayerEquippedBody()
