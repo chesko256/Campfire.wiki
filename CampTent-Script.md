@@ -1,5 +1,6 @@
 _Extends **_Camp_PlaceableObjectBase**_
 ## Overview
+This script controls all tent behavior. The intended use of this script is to be attached to an Activator which will serve as the player's bed roll. Attaching this script and filling out properties in the Creation Kit is how new tents are created; please see the tutorials for more information. Only 3 properties are required in order for the tent to function; see below. This script supports creating a tent with a single bed roll, a lantern, clutter, and more. See [CampTentEx](#robo12) for even more capability.
 
 #### Properties
 * [Setting_BedRollScale](#CampTent_Setting_BedRollScale)
