@@ -1,5 +1,6 @@
 ## Overview
 ### Properties
+* [Setting_BedRollScale](#CampTent_Setting_BedRollScale)
 * [RequiredPositionRef_PlayerBed](#CampTent_RequiredPositionRef_PlayerBed)
 * [RequiredPositionRef_SitFurniture](#CampTent_RequiredPositionRef_SitFurniture)
 * [RequiredPositionRef_LieDownFurniture](#CampTent_RequiredPositionRef_LieDownFurniture)
@@ -33,10 +34,16 @@
 * [PositionRef_Player_ArmorGauntlets](#CampTent_PositionRef_Player_ArmorGauntlets)
 * [PositionRef_Player_ArmorBoots](#CampTent_PositionRef_Player_ArmorBoots)
 * [PositionRef_CenterObjectOverride](#CampTent_PositionRef_CenterObjectOverride)
-* [Setting_BedRollScale](#CampTent_Setting_BedRollScale)
 
 
 ## Properties
+##### <a name="CampTent_Setting_BedRollScale"></a>`Float` Setting_BedRollScale
+
+Optional: The scale to render the player's and follower's bed rolls. 1.0 by default. 
+
+
+
+***
 ##### <a name="CampTent_RequiredPositionRef_PlayerBed"></a>`ObjectReference` RequiredPositionRef_PlayerBed
 
 Required: The player's bed roll (main interactible) position reference. 
@@ -264,12 +271,5 @@ Optional: Position reference of player's foot gear.
 ##### <a name="CampTent_PositionRef_CenterObjectOverride"></a>`ObjectReference` PositionRef_CenterObjectOverride
 
 Optional: Set this to specify a different object as the one which all other tent objects "orbit" when rotated. Uses the Shelter or Player Bed if left blank. 
-
-
-
-***
-##### <a name="CampTent_Setting_BedRollScale"></a>`Float` Setting_BedRollScale
-
-Optional: The scale to render the player's and follower's bed rolls. 1.0 by default. 
 
 
