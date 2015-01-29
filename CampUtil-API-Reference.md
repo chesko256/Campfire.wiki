@@ -3,7 +3,7 @@ The `CampUtil` script is the primary way most mods should interact with Campfire
 <pre>import CampUtil</pre>
 Alternatively, you can call `CampUtil.FunctionName()` without importing CampUtil.
 
-### Global Functions
+#### Global Functions
 * [GetPlayerEquippedHead](#CampUtil_GetPlayerEquippedHead)
 * [GetPlayerEquippedBody](#CampUtil_GetPlayerEquippedBody)
 * [GetPlayerEquippedHands](#CampUtil_GetPlayerEquippedHands)
@@ -18,7 +18,7 @@ Alternatively, you can call `CampUtil.FunctionName()` without importing CampUtil
 
 
 
-## Global Functions
+### Global Functions
 #### <a name="CampUtil_GetPlayerEquippedHead"></a>GetPlayerEquippedHead
 
 Gets the player's currently equipped head armor.
