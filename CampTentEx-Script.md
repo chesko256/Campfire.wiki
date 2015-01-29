@@ -3,7 +3,7 @@ _Extends **CampTent**_
 This script is an expanded version of [CampTent](#robo53), and includes a larger number of optional properties in order to create more elaborate tents. CampTentEx includes support for up to 3 follower bed rolls, 2 additional lanterns, new clutter options, and more. As with [CampTent](#robo53), only the PlayerBed, SitFurniture, and LieDownFurniture Position References are required for the tent to work.
 
 #### Properties
-* [TentAsset_ClutterActivator1](#CampTent_TentAsset_ClutterActivator1)
+* [TentAsset_ClutterActivator1](#CampTentEx_TentAsset_ClutterActivator1)
 * [TentAsset_ClutterActivator2](#CampTentEx_TentAsset_ClutterActivator2)
 * [TentAsset_ClutterActivator3](#CampTentEx_TentAsset_ClutterActivator3)
 * [TentAsset_ClutterActivator4](#CampTentEx_TentAsset_ClutterActivator4)
@@ -84,7 +84,7 @@ This script is an expanded version of [CampTent](#robo53), and includes a larger
 
 ***
 ### Properties
-##### <a name="CampTent_TentAsset_ClutterActivator1"></a>`Activator` TentAsset_ClutterActivator1
+##### <a name="CampTentEx_TentAsset_ClutterActivator1"></a>`Activator` TentAsset_ClutterActivator1
 
 Optional: An activator to place in or around the tent. 
 
