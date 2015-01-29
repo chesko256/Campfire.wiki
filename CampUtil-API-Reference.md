@@ -17,7 +17,6 @@ Alternatively, you can call `CampUtil.FunctionName()` without importing CampUtil
 * [LegalToCampHere](#CampUtil_LegalToCampHere)
 
 
-
 ### Global Functions
 #### <a name="CampUtil_GetPlayerEquippedHead"></a>GetPlayerEquippedHead
 
@@ -289,3 +288,4 @@ True if player's location is a legal camping area; false otherwise.
 **Notes**
 
 In Campfire, it is illegal for the player to place Placeable Objects inside houses, other owned buildings (inns, taverns), and within range of / inside settled areas like towns and cities.
+
