@@ -49,185 +49,259 @@ The `CampPlaceableObjectEx` script an expanded version of `CampPlaceableObject`,
 ### Properties
 ##### <a name="CampPlaceableObject_Asset_ExtraStatic1"></a>`Static` Asset_ExtraStatic1
 
+Optional: A static to place near this object. 
+
 
 
 ***
 ##### <a name="CampPlaceableObjectEx_Asset_ExtraStatic2"></a>`Static` Asset_ExtraStatic2
+
+Optional: A static to place near this object. 
 
 
 
 ***
 ##### <a name="CampPlaceableObjectEx_Asset_ExtraStatic3"></a>`Static` Asset_ExtraStatic3
 
+Optional: A static to place near this object. 
+
 
 
 ***
 ##### <a name="CampPlaceableObjectEx_Asset_ExtraStatic4"></a>`Static` Asset_ExtraStatic4
+
+Optional: A static to place near this object. 
 
 
 
 ***
 ##### <a name="CampPlaceableObjectEx_Asset_ExtraStatic5"></a>`Static` Asset_ExtraStatic5
 
+Optional: A static to place near this object. 
+
 
 
 ***
 ##### <a name="CampPlaceableObjectEx_Asset_ExtraActivator1"></a>`Activator` Asset_ExtraActivator1
+
+Optional: An activator to place near this object. 
 
 
 
 ***
 ##### <a name="CampPlaceableObjectEx_Asset_ExtraActivator2"></a>`Activator` Asset_ExtraActivator2
 
+Optional: An activator to place near this object. 
+
 
 
 ***
 ##### <a name="CampPlaceableObjectEx_Asset_ExtraActivator3"></a>`Activator` Asset_ExtraActivator3
+
+Optional: An activator to place near this object. 
 
 
 
 ***
 ##### <a name="CampPlaceableObjectEx_Asset_ExtraActivator4"></a>`Activator` Asset_ExtraActivator4
 
+Optional: An activator to place near this object. 
+
 
 
 ***
 ##### <a name="CampPlaceableObjectEx_Asset_ExtraActivator5"></a>`Activator` Asset_ExtraActivator5
+
+Optional: An activator to place near this object. 
 
 
 
 ***
 ##### <a name="CampPlaceableObjectEx_Asset_ExtraFurniture1"></a>`Furniture` Asset_ExtraFurniture1
 
+Optional: A piece of furniture to place near this object. 
+
 
 
 ***
 ##### <a name="CampPlaceableObjectEx_Asset_ExtraFurniture2"></a>`Furniture` Asset_ExtraFurniture2
+
+Optional: A piece of furniture to place near this object. 
 
 
 
 ***
 ##### <a name="CampPlaceableObjectEx_Asset_ExtraFurniture3"></a>`Furniture` Asset_ExtraFurniture3
 
+Optional: A piece of furniture to place near this object. 
+
 
 
 ***
 ##### <a name="CampPlaceableObjectEx_Asset_ExtraFurniture4"></a>`Furniture` Asset_ExtraFurniture4
+
+Optional: A piece of furniture to place near this object. 
 
 
 
 ***
 ##### <a name="CampPlaceableObjectEx_Asset_ExtraFurniture5"></a>`Furniture` Asset_ExtraFurniture5
 
+Optional: A piece of furniture to place near this object. 
+
 
 
 ***
 ##### <a name="CampPlaceableObjectEx_Asset_ExtraLight1"></a>`Light` Asset_ExtraLight1
+
+Optional: A light source to place near this object. 
 
 
 
 ***
 ##### <a name="CampPlaceableObjectEx_Asset_ExtraLight2"></a>`Light` Asset_ExtraLight2
 
+Optional: A light source to place near this object. 
+
 
 
 ***
 ##### <a name="CampPlaceableObjectEx_Asset_ExtraLight3"></a>`Light` Asset_ExtraLight3
+
+Optional: A light source to place near this object. 
 
 
 
 ***
 ##### <a name="CampPlaceableObjectEx_PositionRef_ExtraStatic1"></a>`ObjectReference` PositionRef_ExtraStatic1
 
+Optional: Extra Static object position reference. 
+
 
 
 ***
 ##### <a name="CampPlaceableObjectEx_PositionRef_ExtraStatic2"></a>`ObjectReference` PositionRef_ExtraStatic2
+
+Optional: Extra Static object position reference. 
 
 
 
 ***
 ##### <a name="CampPlaceableObjectEx_PositionRef_ExtraStatic3"></a>`ObjectReference` PositionRef_ExtraStatic3
 
+Optional: Extra Static object position reference. 
+
 
 
 ***
 ##### <a name="CampPlaceableObjectEx_PositionRef_ExtraStatic4"></a>`ObjectReference` PositionRef_ExtraStatic4
+
+Optional: Extra Static object position reference. 
 
 
 
 ***
 ##### <a name="CampPlaceableObjectEx_PositionRef_ExtraStatic5"></a>`ObjectReference` PositionRef_ExtraStatic5
 
+Optional: Extra Static object position reference. 
+
 
 
 ***
 ##### <a name="CampPlaceableObjectEx_PositionRef_ExtraActivator1"></a>`ObjectReference` PositionRef_ExtraActivator1
+
+Optional: Extra Activator object position reference. 
 
 
 
 ***
 ##### <a name="CampPlaceableObjectEx_PositionRef_ExtraActivator2"></a>`ObjectReference` PositionRef_ExtraActivator2
 
+Optional: Extra Activator object position reference. 
+
 
 
 ***
 ##### <a name="CampPlaceableObjectEx_PositionRef_ExtraActivator3"></a>`ObjectReference` PositionRef_ExtraActivator3
+
+Optional: Extra Activator object position reference. 
 
 
 
 ***
 ##### <a name="CampPlaceableObjectEx_PositionRef_ExtraActivator4"></a>`ObjectReference` PositionRef_ExtraActivator4
 
+Optional: Extra Activator object position reference. 
+
 
 
 ***
 ##### <a name="CampPlaceableObjectEx_PositionRef_ExtraActivator5"></a>`ObjectReference` PositionRef_ExtraActivator5
+
+Optional: Extra Activator object position reference. 
 
 
 
 ***
 ##### <a name="CampPlaceableObjectEx_PositionRef_ExtraFurniture1"></a>`ObjectReference` PositionRef_ExtraFurniture1
 
+Optional: Extra Furniture object position reference. 
+
 
 
 ***
 ##### <a name="CampPlaceableObjectEx_PositionRef_ExtraFurniture2"></a>`ObjectReference` PositionRef_ExtraFurniture2
+
+Optional: Extra Furniture object position reference. 
 
 
 
 ***
 ##### <a name="CampPlaceableObjectEx_PositionRef_ExtraFurniture3"></a>`ObjectReference` PositionRef_ExtraFurniture3
 
+Optional: Extra Furniture object position reference. 
+
 
 
 ***
 ##### <a name="CampPlaceableObjectEx_PositionRef_ExtraFurniture4"></a>`ObjectReference` PositionRef_ExtraFurniture4
+
+Optional: Extra Furniture object position reference. 
 
 
 
 ***
 ##### <a name="CampPlaceableObjectEx_PositionRef_ExtraFurniture5"></a>`ObjectReference` PositionRef_ExtraFurniture5
 
+Optional: Extra Furniture object position reference. 
+
 
 
 ***
 ##### <a name="CampPlaceableObjectEx_PositionRef_ExtraLight1"></a>`ObjectReference` PositionRef_ExtraLight1
+
+Optional: Extra Light object position reference. 
 
 
 
 ***
 ##### <a name="CampPlaceableObjectEx_PositionRef_ExtraLight2"></a>`ObjectReference` PositionRef_ExtraLight2
 
+Optional: Extra Light object position reference. 
+
 
 
 ***
 ##### <a name="CampPlaceableObjectEx_PositionRef_ExtraLight3"></a>`ObjectReference` PositionRef_ExtraLight3
 
+Optional: Extra Light object position reference. 
+
 
 
 ***
 ##### <a name="CampPlaceableObjectEx_PositionRef_CenterObjectOverride"></a>`ObjectReference` PositionRef_CenterObjectOverride
+
+Optional: Set this to specify a different object as the one which all other objects "orbit" when rotated. Uses this object if left blank. 
 
 
 
