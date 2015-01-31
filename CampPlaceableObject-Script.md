@@ -1,6 +1,6 @@
 _Extends **_Camp_PlaceableObjectBase**_
 ## Overview
-The `CampPlaceableObject` script is for creating simple, single-object Placeable Objects. It can be attached to an Activator or Furniture.
+The `CampPlaceableObject` script is for creating simple Placeable Objects. It can be attached to an Activator or Furniture.
 
 #### Inherited Properties
 * [Required_InventoryItem](#CampTent_Required_InventoryItem)
