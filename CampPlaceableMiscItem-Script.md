@@ -1,4 +1,6 @@
+_Extends **ObjectReference**_
 ## Overview
+Attach this script to a Misc Item that represents the inventory item of a Placeable Object.
 
 #### Properties
 * [Required_placement_indicator](#CampPlaceableMiscItem_Required_placement_indicator)
