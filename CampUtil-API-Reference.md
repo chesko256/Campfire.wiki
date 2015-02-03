@@ -12,6 +12,7 @@ The `CampUtil` script is the primary way most mods should interact with Campfire
 * [PlayerCanPlaceObjects](#CampUtil_PlayerCanPlaceObjects)
 * [IsPlayerPlacingObject](#CampUtil_IsPlayerPlacingObject)
 * [IsPlaceableObject](#CampUtil_IsPlaceableObject)
+* [IsTent](#CampUtil_IsTent)
 * [LegalToCampHere](#CampUtil_LegalToCampHere)
 
 
@@ -260,6 +261,29 @@ True if the Form is a Placeable Object, false otherwise.
 
     if IsPlaceableObject()
             debug.trace("The item is a placeable object.")
+    endif
+
+***
+#### <a name="CampUtil_IsTent"></a>IsTent
+
+Whether or not the Form is a Tent.
+
+**Syntax**
+
+    bool function IsTent(Form akBaseObject) global
+
+**Parameters**
+
+-   akBaseObject: The base object to check.
+
+**Return Value**
+
+True if the Form is a Tent, false otherwise.
+
+**Examples**
+
+    if IsTent()
+            debug.trace("The item is a tent.")
     endif
 
 ***
