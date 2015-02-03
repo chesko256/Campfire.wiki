@@ -4,8 +4,6 @@ Attach this script to a Misc Item that represents the inventory item of a Placea
 
 #### Properties
 * [Required_placement_indicator](#CampPlaceableMiscItem_Required_placement_indicator)
-* [Required_this_item](#CampPlaceableMiscItem_Required_this_item)
-* [z_position_offset](#CampPlaceableMiscItem_z_position_offset)
 * [z_angle_offset](#CampPlaceableMiscItem_z_angle_offset)
 * [consumable_ingredient](#CampPlaceableMiscItem_consumable_ingredient)
 * [consumable_misc_item](#CampPlaceableMiscItem_consumable_misc_item)
@@ -16,20 +14,6 @@ Attach this script to a Misc Item that represents the inventory item of a Placea
 ##### <a name="CampPlaceableMiscItem_Required_placement_indicator"></a>`Activator` Required_placement_indicator
 
 Required: The object that will indicate to the player where to place this item. 
-
-
-
-***
-##### <a name="CampPlaceableMiscItem_Required_this_item"></a>`MiscObject` Required_this_item
-
-Required: Fill this property with the Misc Item this script is attached to. (Can't be "learned" by the script at runtime.) 
-
-
-
-***
-##### <a name="CampPlaceableMiscItem_z_position_offset"></a>`float` z_position_offset
-
-Adjust far up or down from the indicated position to place this item. Use if placed item is always above or below placement indicator position. 
 
 
 
