@@ -1,6 +1,6 @@
 ## 1.0 (Initial Release)
 
-_These notes correspond to an **unreleased** version of Campfire. Please be patient until it is finished; these notes can change at any time as development progresses._
+_These notes are for an **unreleased** version of Campfire. Please be patient until it is finished; these notes can change at any time as development progresses._
 
 These notes are mainly for current Frostfall 2.6 players who want to know what changes and improvements have been made to the former Frostfall camping system.
 
