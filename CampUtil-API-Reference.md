@@ -180,11 +180,13 @@ Whether or not the player can currently place Placeable Objects (tents, etc).
 
 **Syntax**
 
-    bool function PlayerCanPlaceObjects(bool abShowMessage = true) global
+    bool function PlayerCanPlaceObjects(bool abShowMessage = true, bool abPlayerBusyCheck = true) global
 
 **Parameters**
 
 -   abShowMessage: Whether to show an informative message detailing why the player can't place a Placeable Object right now if returning false.
+
+-   abPlayerBusyCheck: Whether or not to check if the player is already placing an object.
 
 **Return Value**
 
