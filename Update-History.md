@@ -1,0 +1,41 @@
+## 1.0 (Initial Release)
+These notes are mainly for current Frostfall 2.6 players who want to know what changes and improvements have been made to the former Frostfall camping system.
+
+#### Features and Enhancements (Users)
+* Completely overhauled the code that places objects and moves the blue placement indicator. The placement indicator moves along the ground **up to 2x** faster. Tents and other objects spawn **up to 10x** faster than in Frostfall 2.6. Placing camping equipment should now be more friendly to heavily-modded games and lower-performance systems.
+
+* You can now **remove and lay down your body armor** inside your tent. All tents have been updated to support this feature.
+
+* **Followers can now remove and lay down their weapons** and shield when inside a tent. All tents have been updated to support this feature.
+
+* You can now define a **sleepwear outfit** to be worn when removing your gear when sitting or lying down in a tent.
+
+* You can toggle the sleepwear outfit to Sitting and Sleeping, Sleeping Only, or Off.
+
+* You can individually toggle each category of gear (gloves, boots, etc) to remove or not remove inside a tent.
+
+* You can now toggle "Camping Illegal in Settled Areas" On or Off.
+
+#### Features and Enhancements (Mod Developers)
+
+* A **new, easy-to-use system for modders** has been added for creating your own Campfire-enabled mods. Create your own tents, placeable objects, and more, complete with out of the box compatibility with Frostfall and others. In most cases, no scripting is necessary; see the Tutorials page for more details. For those that have more specific needs, most functions of the Object Placement System can be easily overridden so you can modify the way things are placed as you see fit.
+
+* A new **Campfire API** (accessed via the `CampUtil` script) has been added so that existing mods can more easily ensure compatibility with Campfire and leverage some of its features.
+
+* Several new keywords have been added that can be checked. See the Compatibility guide for more details.
+
+* An optional `required_perk` property has been added to all Placeable Objects, making integration patches with other mods that ordinarily require the player to have a certain perk to use certain kinds of items easier.
+
+#### Changes
+* It is now no longer illegal to camp near the Solitude Sawmill.
+
+* The placement indicator when placing objects is no longer transparent.
+
+* Camping equipment can be created via Survival Skills or at a Tanning Rack at any time. Campfire is lightweight and is "always on", similar to other existing stand-alone camping mods.
+
+#### Bug Fixes
+* Every script has been carefully profiled and fine-tuned for performance while maintaining code readability and eliminating Papyrus log errors.
+
+* The reliability of error messages and when they appear as it relates to placing camping equipment has been improved.
+
+* Being "in combat" is no longer used as a flag for any checks; the system checks if the player was recently hit with an attack instead. The player can become "in combat" for a variety of reasons and at long distances from an enemy, resulting in players being unable to place things in otherwise safe situations.
