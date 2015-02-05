@@ -5,7 +5,18 @@ _These notes are for an **unreleased** version of Campfire. Please be patient un
 These notes are mainly for current Frostfall 2.6 players who want to know what changes and improvements have been made to the former Frostfall camping system.
 
 #### Features and Enhancements (Users)
+
 * Completely overhauled the code that places objects and moves the blue placement indicator. The placement indicator moves along the ground **up to 2x** faster. Tents and other objects spawn **up to 10x** faster than in Frostfall 2.6. Placing camping equipment should now be more friendly to heavily-modded games and lower-performance systems.
+
+* You can now toggle "Camping Illegal in Settled Areas" On or Off.
+
+* Camping too close to settled areas is no longer an arbitrary restriction, and now ties into the crime system. You can now place camping equipment even when it is illegal. 
+
+	* If seen by a guard, they will approach you and tell you to leave. They will leave you alone when all placed items are picked up. If you do nothing, they will charge you with trespassing and may try to arrest you.
+
+	* Innkeepers and homeowners will also demand that you leave if camping equipment is placed inside a home, inn, etc. They will stop once all equipment is picked up. If nothing is done, they will report you for trespassing.
+
+	* You will still be notified with a red indicator when placing equipment in an illegal location.
 
 * You can now **remove and lay down your body armor** inside your tent. All tents have been updated to support this feature.
 
@@ -28,12 +39,6 @@ These notes are mainly for current Frostfall 2.6 players who want to know what c
 * An optional `required_perk` property has been added to all Placeable Objects, making integration patches with other mods that ordinarily require the player to have a certain perk to use certain kinds of items easier.
 
 #### Changes
-* You can now toggle "Camping Illegal in Settled Areas" On or Off.
-
-* Camping too close to settled areas is no longer an arbitrary restriction, and now ties into the crime system. You can now place camping equipment even when it is illegal. 
-** If seen by a guard, they will approach you and tell you to leave. They will leave you alone when all placed items are picked up. If you do nothing, they will charge you with trespassing and may try to arrest you.
-** Innkeepers and homeowners will also demand that you leave if camping equipment is placed inside a home, inn, etc. They will stop once all equipment is picked up. If nothing is done, they will report you for trespassing.
-** You will still be notified with a red indicator when placing equipment in an illegal location.
 
 * It is now no longer illegal to camp near the Solitude Sawmill.
 
