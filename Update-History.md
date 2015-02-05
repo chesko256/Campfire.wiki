@@ -17,8 +17,6 @@ These notes are mainly for current Frostfall 2.6 players who want to know what c
 
 * You can individually toggle each category of gear (gloves, boots, etc) to remove or not remove inside a tent.
 
-* You can now toggle "Camping Illegal in Settled Areas" On or Off.
-
 #### Features and Enhancements (Mod Developers)
 
 * A **new, easy-to-use system for modders** has been added for creating your own Campfire-enabled mods. Create your own tents, placeable objects, and more, complete with out of the box compatibility with Frostfall and others. In most cases, no scripting is necessary; see the Tutorials page for more details. For those that have more specific needs, most functions of the Object Placement System can be easily overridden so you can modify the way things are placed as you see fit.
@@ -30,6 +28,13 @@ These notes are mainly for current Frostfall 2.6 players who want to know what c
 * An optional `required_perk` property has been added to all Placeable Objects, making integration patches with other mods that ordinarily require the player to have a certain perk to use certain kinds of items easier.
 
 #### Changes
+* You can now toggle "Camping Illegal in Settled Areas" On or Off.
+
+* Camping too close to settled areas is no longer an arbitrary restriction, and now ties into the crime system. You can now place camping equipment even when it is illegal. 
+** If seen by a guard, they will approach you and tell you to leave. They will leave you alone when all placed items are picked up. If you do nothing, they will charge you with trespassing and may try to arrest you.
+** Innkeepers and homeowners will also demand that you leave if camping equipment is placed inside a home, inn, etc. They will stop once all equipment is picked up. If nothing is done, they will report you for trespassing.
+** You will still be notified with a red indicator when placing equipment in an illegal location.
+
 * It is now no longer illegal to camp near the Solitude Sawmill.
 
 * The placement indicator when placing objects is no longer transparent.
