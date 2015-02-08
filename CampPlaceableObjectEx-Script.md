@@ -1,6 +1,6 @@
 _Extends **CampPlaceableObject**_
 ## Overview
-The `CampPlaceableObjectEx` script is an expanded version of [CampPlaceableObject](#robo126), for creating more elaborate multi-part placeable objects (such as a barrel with a lantern and a chair). Can be attached to an Activator or Furniture object that serves as the main interactible.
+The `CampPlaceableObjectEx` script is an expanded version of CampPlaceableObject, for creating more elaborate multi-part placeable objects (such as a barrel with a lantern and a chair). Can be attached to an Activator or Furniture object that serves as the main interactible.
 
 #### Properties
 * [Asset_ExtraStatic1](#CampPlaceableObject_Asset_ExtraStatic1)

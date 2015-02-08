@@ -8,6 +8,28 @@ These notes are mainly for current Frostfall 2.6 players who want to know what c
 
 * Completely overhauled the code that places objects and moves the blue placement indicator. The placement indicator moves along the ground **up to 2x** faster. Tents and other objects spawn **up to 10x** faster than in Frostfall 2.6. Placing camping equipment should now be more friendly to heavily-modded games and lower-performance systems.
 
+* There is a new, faster **Quick Use Mode** for doing things with all Placeable Objects without a menu prompt. Quick Use Mode is Off by default.
+
+	* Activating a Placeable Object while standing will use it as normal.
+
+	* Activating a Placeable Object while sneaking will pick it up.
+
+	* Because their interaction is more complex, tents still have menus when activated while standing. They are picked up immediately when activated while sneaking, however.
+
+* Placeable Objects can now be destroyed with weapons. Some can be destroyed with spells. This feature is toggleable with "Destructible Campsite Items" and is On by default.
+
+	* Attacking most Placeable Objects 4 times with a weapon in a narrow span of time will destroy it.
+
+	* Attacking some Placeable Objects with fire magic will cause them to burn down if enough damage is received.
+
+	* Arrows cannot destroy Placeable Objects.
+
+	* Players as well as NPCs can destroy campsite equipment this way.
+
+	* Modders: use the `isCampfireBreakableMaterialWood`, `isCampfireBurnable`, and other keywords to control the behavior of your objects when hit with weapons and spells.
+
+* Tents now have collision with weapons and projectiles again. They remain collisionless to actors moving through them (to prevent followers and other NCPs in the world from getting stuck on them).
+
 * You can now toggle "Camping Illegal in Settled Areas" On or Off.
 
 * Camping too close to settled areas is no longer an arbitrary restriction, and now ties into the crime system. You can now place camping equipment even when it is illegal. 
