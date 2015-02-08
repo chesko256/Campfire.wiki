@@ -28,7 +28,7 @@ These notes are mainly for current Frostfall 2.6 players who want to know what c
 
 	* Modders: use the `isCampfireBreakableMaterialWood`, `isCampfireBurnable`, and other keywords to control the behavior of your objects when hit with weapons and spells.
 
-* Tents now have collision with weapons and projectiles again. They remain collisionless to actors moving through them (to prevent followers and other NCPs in the world from getting stuck on them).
+* Tents now have collision with weapons and projectiles again. They remain collisionless to actors moving through them (to prevent followers and other NPCs in the world from getting stuck on them).
 
 * You can now toggle "Camping Illegal in Settled Areas" On or Off.
 
