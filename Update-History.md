@@ -49,6 +49,6 @@ These notes are mainly for current Frostfall 2.6 players who want to know what c
 #### Bug Fixes
 * Every script has been carefully profiled and fine-tuned for performance while maintaining code readability and eliminating Papyrus log errors.
 
-* The reliability of error messages and when they appear as it relates to placing camping equipment has been improved.
+* The reliability of error messages and when they appear (can't place items while swimming, can't place items while mounted, can't place something while placing something else, etc) has been improved.
 
 * Being "in combat" is no longer used as a flag for any checks; the system checks if the player was recently hit with an attack instead. The player can become "in combat" for a variety of reasons and at long distances from an enemy, resulting in players being unable to place things in otherwise safe situations.
