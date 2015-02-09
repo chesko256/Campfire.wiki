@@ -16,11 +16,11 @@ These notes are mainly for current Frostfall 2.6 players who want to know what c
 
 	* Because their interaction is more complex, tents still have menus when activated while standing. They are picked up immediately when activated while sneaking, however.
 
-* Placeable Objects can now be destroyed with weapons. Some can be destroyed with spells. This feature is toggleable with "Destructible Campsite Items" and is On by default.
+* Placeable Objects can now be destroyed with weapons. Some can be destroyed with spells and abilities. This feature is toggleable with "Destructible Campsite Items" and is On by default.
 
 	* Attacking most Placeable Objects 4 times with a weapon in a narrow span of time will destroy it.
 
-	* Attacking some Placeable Objects with fire magic will cause them to burn down if enough damage is received.
+	* Attacking some Placeable Objects with fire magic, fire shouts, bashing with a torch, or dragon's breath will cause them to burn down if enough damage is received.
 
 	* Arrows cannot destroy Placeable Objects.
 
@@ -28,7 +28,7 @@ These notes are mainly for current Frostfall 2.6 players who want to know what c
 
 	* Modders: use the `isCampfireBreakableMaterialWood`, `isCampfireBurnable`, and other keywords to control the behavior of your objects when hit with weapons and spells.
 
-* Tents now have collision with weapons and projectiles again. They remain collisionless to actors moving through them (to prevent followers and other NPCs in the world from getting stuck on them).
+* Tents now have collision with weapons, spells, and other environmental effects again. They remain collisionless to actors moving through them (to prevent followers and other NPCs in the world from getting stuck on them) and to projectiles (arrows, etc).
 
 * You can now toggle "Camping Illegal in Settled Areas" On or Off.
 

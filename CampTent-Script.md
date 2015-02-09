@@ -16,6 +16,7 @@ This script controls all tent behavior. Attach this script to an Activator which
 * [TentAsset_ClutterStatic3](#CampTent_TentAsset_ClutterStatic3)
 * [TentAsset_ClutterStatic4](#CampTent_TentAsset_ClutterStatic4)
 * [TentAsset_ClutterStatic5](#CampTent_TentAsset_ClutterStatic5)
+* [TentAsset_ShelterDestructionCollider](#CampTent_TentAsset_ShelterDestructionCollider)
 * [PositionRef_FrontExitMarker](#CampTent_PositionRef_FrontExitMarker)
 * [PositionRef_Shelter](#CampTent_PositionRef_Shelter)
 * [PositionRef_Ward](#CampTent_PositionRef_Ward)
@@ -131,6 +132,13 @@ Optional: A static to place in or around the tent.
 ##### <a name="CampTent_TentAsset_ClutterStatic5"></a>`Static` TentAsset_ClutterStatic5
 
 Optional: A static to place in or around the tent. 
+
+
+
+***
+##### <a name="CampTent_TentAsset_ShelterDestructionCollider"></a>`Activator` TentAsset_ShelterDestructionCollider
+
+Optional: Activator that passes its OnHit data to this object. Used to allow hitting the shelter object to destroy the tent. 
 
 
 
