@@ -84,7 +84,7 @@ These notes are mainly for current Frostfall 2.6 players who want to know what c
 
 	* Different campfires now produce different amounts of light, based on their size. If Frostfall is installed, campfires produce different amounts of heat according to their size.
 
-	* Kindling is now required to create all campfires. Kindling can be created from a wide variety of items.
+	* Kindling is now required to create all campfires. Kindling can be created from a wide variety of items, or found when obtaining deadwood.
 
 * It is now no longer illegal to camp near the Solitude Sawmill.
 
