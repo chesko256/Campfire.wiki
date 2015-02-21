@@ -60,6 +60,32 @@ These notes are mainly for current Frostfall 2.6 players who want to know what c
 
 #### Changes
 
+* Wood harvesting has been changed significantly.
+
+	* Axe durability has been removed.
+
+	* Wood harvesting is no longer an 'ability' accessed from Survival Skills. Instead, deadwood can be picked up by finding loose pieces or at the base of some trees in the world.
+
+	* Deadwood can be obtained by chopping fallen trees and hollow logs in the world.
+
+	* Kindling can be obtained occasionally when obtaining deadwood.
+
+	* Firewood is now only obtainable by using a wood chopping block, and is never found in the wilderness.
+
+* The way campfires are built has changed significantly.
+
+	* Campfires are still created using the *Survival Skills* power and selecting *Build Campfire*.
+
+	* There is now a hotkey for *Build Campfire*.
+
+	* Selecting the fire ring now brings up a crafting menu, which lists all available campfire recipes.
+
+	* The number of things a campfire can be created from has been substantially increased.
+
+	* Different campfires now produce different amounts of light, based on their size. If Frostfall is installed, campfires produce different amounts of heat according to their size.
+
+	* Kindling is now required to create all campfires. Kindling can be created from a wide variety of items.
+
 * It is now no longer illegal to camp near the Solitude Sawmill.
 
 * The placement indicator when placing objects is no longer transparent.
