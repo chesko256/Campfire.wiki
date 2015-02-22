@@ -4,7 +4,7 @@ _These notes are for an **unreleased** version of Campfire. Please be patient un
 
 These notes are mainly for current Frostfall 2.6 players who want to know what changes and improvements have been made to the former Frostfall camping system.
 
-#### Features and Enhancements (Users)
+#### Features, Enhancements, and Major Changes (Users)
 
 * Completely overhauled the code that places objects and moves the blue placement indicator. The placement indicator moves along the ground **up to 2x** faster. Tents and other objects spawn **up to 10x** faster than in Frostfall 2.6. Placing camping equipment should now be more friendly to heavily-modded games and lower-performance systems.
 
@@ -16,15 +16,39 @@ These notes are mainly for current Frostfall 2.6 players who want to know what c
 
 	* Because their interaction is more complex, tents still have menus when activated while standing. They are picked up immediately when activated while sneaking, however.
 
-* Campsite items **can now be destroyed** with weapons, spells and abilities. This feature is toggleable with "Destructible Campsite Items" and is On by default.
+* Campsite items **can now be destroyed** with torches, spells and abilities. This feature is toggleable with "Destructible Campsite Items" and is On by default.
 
-	* Attacking most campsite items 5 times with a weapon in a narrow span of time will destroy it.
-
-	* Attacking some campsite items with fire (including fire magic, fire shouts, bashing with a torch, or dragon's breath) will cause them to burn down if enough damage is received.
-
-	* Arrows cannot destroy campsite items.
+	* Attacking some campsite items with fire (including bashing with a torch, fire magic, fire shouts, or dragon's breath) will cause them to burn down if enough damage is received.
 
 	* Players as well as creatures / NPCs can destroy campsite items this way.
+
+* **Wood harvesting** has been changed significantly.
+
+	* Axe durability has been removed.
+
+	* Wood harvesting is no longer an 'ability' accessed from Survival Skills.
+
+	* Fallen Branches can be obtained by harvesting them from some trees or driftwood throughout the world. Because snow covers ground-level branches, Fallen Branches cannot be found beside trees where there is snow.
+
+	* Deadwood can be obtained by chopping fallen trees and hollow logs in the world with a woodcutter's axe. This occasionally yields Tinder and Fallen Branches as well.
+
+	* Firewood is now only obtainable by using a wood chopping block, and is never found in the wilderness.
+
+* The way **campfires** are built has changed significantly.
+
+	* Campfires are still created using the *Survival Skills* power and selecting *Build Campfire*.
+
+	* There is now a hotkey for *Build Campfire*.
+
+	* Selecting the fire ring now brings up a crafting menu, which lists all available campfire recipes.
+
+	* The number of things a campfire can be created from has been substantially increased.
+
+	* There are 4 types of campfires that can be created: Fragile, Flickering, Crackling, and Roaring.
+
+	* Different campfires now produce different amounts of light, based on their size. If Frostfall is installed, campfires produce different amounts of heat according to their size.
+
+	* Campfires can be "upgraded" after they are lit by activating them and adding the appropriate amount of fuel.
 
 * Tents now have collision with weapons, spells, and other environmental effects again. They remain collisionless to actors moving through them (to prevent followers and other NPCs in the world from getting stuck on them) and to projectiles (arrows, etc).
 
@@ -46,8 +70,6 @@ These notes are mainly for current Frostfall 2.6 players who want to know what c
 
 * You can toggle the sleepwear outfit to Sitting and Sleeping, Sleeping Only, or Off.
 
-* You can individually toggle each category of gear (gloves, boots, etc) to remove or not remove inside a tent.
-
 #### Features and Enhancements (Mod Developers)
 
 * A **new, easy-to-use system for modders** has been added for creating your own Campfire-enabled mods. Create your own tents, placeable objects, and more, complete with out of the box compatibility with Frostfall and others. In most cases, no scripting is necessary; see the Tutorials page for more details. For those that have more specific needs, most functions of the Object Placement System can be easily overridden so you can modify the way things are placed as you see fit.
@@ -58,33 +80,9 @@ These notes are mainly for current Frostfall 2.6 players who want to know what c
 
 * An optional `required_perk` property has been added to all Placeable Objects, making integration patches with other mods that ordinarily require the player to have a certain perk to use certain kinds of items easier.
 
-#### Changes
+#### Minor Changes
 
-* Wood harvesting has been changed significantly.
-
-	* Axe durability has been removed.
-
-	* Wood harvesting is no longer an 'ability' accessed from Survival Skills. Instead, deadwood can be picked up by finding loose pieces or at the base of some trees in the world.
-
-	* Deadwood can be obtained by chopping fallen trees and hollow logs in the world.
-
-	* Kindling can be obtained occasionally when obtaining deadwood.
-
-	* Firewood is now only obtainable by using a wood chopping block, and is never found in the wilderness.
-
-* The way campfires are built has changed significantly.
-
-	* Campfires are still created using the *Survival Skills* power and selecting *Build Campfire*.
-
-	* There is now a hotkey for *Build Campfire*.
-
-	* Selecting the fire ring now brings up a crafting menu, which lists all available campfire recipes.
-
-	* The number of things a campfire can be created from has been substantially increased.
-
-	* Different campfires now produce different amounts of light, based on their size. If Frostfall is installed, campfires produce different amounts of heat according to their size.
-
-	* Kindling is now required to create all campfires. Kindling can be created from a wide variety of items, or found when obtaining deadwood.
+* You can individually toggle each category of gear (gloves, boots, etc) to remove or not remove inside a tent.
 
 * It is now no longer illegal to camp near the Solitude Sawmill.
 
