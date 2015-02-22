@@ -34,6 +34,10 @@ These notes are mainly for current Frostfall 2.6 players who want to know what c
 
 	* Firewood is now only obtainable by using a wood chopping block, and is never found in the wilderness.
 
+	* Dense Stones are now found when searching for Fallen Branches near trees.
+
+	* Stone Hatchets are destroyed after using them to chop fallen trees and logs. However, a substantial amount of wood is yielded from all fallen trees and logs (compared to the amount of )
+
 * The way **campfires** are built has changed significantly.
 
 	* Campfires are still created using the *Survival Skills* power and selecting *Build Campfire*.
@@ -95,4 +99,4 @@ These notes are mainly for current Frostfall 2.6 players who want to know what c
 
 * The reliability of error messages and when they appear (can't place items while swimming, can't place items while mounted, can't place something while placing something else, etc) has been improved.
 
-* Being "in combat" is no longer used as a flag for any checks; the system checks if the player was recently hit with an attack instead. The player can become "in combat" for a variety of reasons and at long distances from an enemy, resulting in players being unable to place things in otherwise safe situations.
+* Being "in combat" is no longer used as a flag for any checks; the system checks if the player was recently hit with an attack instead. The player can become "in combat" for a variety of reasons and at long distances from an enemy, resulting in players being unable to place things in otherwise safe situations. (Example: Being 'in combat' with a slaughterfish that will never be able to reach the player.)
