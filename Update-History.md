@@ -28,15 +28,19 @@ These notes are mainly for current Frostfall 2.6 players who want to know what c
 
 	* Wood harvesting is no longer an 'ability' accessed from Survival Skills.
 
-	* Fallen Branches can be obtained by harvesting them from some trees or driftwood throughout the world. Because snow covers ground-level branches, Fallen Branches cannot be found beside trees where there is snow.
+	* Deadwood can be obtained by chopping fallen trees and hollow logs in the world with a woodcutter's axe. This mechanic is functionally equivalent to using a pickaxe at an ore vein. Occasionally yields Tinder and Dry Branches as well.
 
-	* Deadwood can be obtained by chopping fallen trees and hollow logs in the world with a woodcutter's axe. This occasionally yields Tinder and Fallen Branches as well.
+	* Harvesting deadwood as mentioned passes time normally, similar to the amount of time it takes to mine an ore vein; time no longer passes in the background while harvesting wood.
+
+	* You can hit fallen logs and trees with your woodcutter's axe to harvest them instead of activating them.
+
+	* Dry Branches can be obtained by harvesting them from some trees or driftwood throughout the world. Because snow covers ground-level branches, Dry Branches cannot be found beside trees where there is snow.
 
 	* Firewood is now only obtainable by using a wood chopping block, and is never found in the wilderness.
 
-	* Dense Stones are now found when searching for Fallen Branches near trees.
+	* Dense Stones are now found when searching for Dry Branches near trees.
 
-	* Stone Hatchets are destroyed after using them to chop fallen trees and logs. However, a substantial amount of wood is yielded from all fallen trees and logs (compared to the amount of )
+	* Stone Hatchets are destroyed after using them to chop fallen trees and logs. However, a substantial amount of wood is yielded from all fallen trees and logs (nearly always enough to build at least one campfire).
 
 * The way **campfires** are built has changed significantly.
 
