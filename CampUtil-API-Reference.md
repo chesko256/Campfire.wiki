@@ -13,6 +13,7 @@ The `CampUtil` script is the primary way most mods should interact with Campfire
 * [IsPlayerPlacingObject](#CampUtil_IsPlayerPlacingObject)
 * [IsPlaceableObject](#CampUtil_IsPlaceableObject)
 * [LegalToCampHere](#CampUtil_LegalToCampHere)
+* [GetAreaCampingFaction](#CampUtil_GetAreaCampingFaction)
 
 
 ### Global Functions
@@ -290,4 +291,28 @@ True if player's location is a legal camping area; false otherwise.
 **Notes**
 
 In Campfire, it is illegal for the player to place Placeable Objects inside houses, other owned buildings (inns, taverns), and within range of / inside settled areas like towns and cities.
+
+***
+#### <a name="CampUtil_GetAreaCampingFaction"></a>GetAreaCampingFaction
+
+Returns the faction that dictates camping legality in this area.
+
+**Syntax**
+
+    Faction function GetAreaCampingFaction(ObjectReference akCenter) global
+
+**Parameters**
+
+akCenter: The object whose surroundings to check.
+
+**Return Value**
+
+If akCenter is in an illegal camping area, returns the faction responsible for making it illegal, else, returns None.
+
+**Examples**
+
+    Faction property MyCoolFaction auto
+    if GetAreaCampingFaction() == MyCoolFaction
+            debug.trace("MyCoolFaction are a bunch of facists for not letting me camp here!")
+    endif
 
