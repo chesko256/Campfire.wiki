@@ -63,6 +63,7 @@ This script is an expanded version of [CampTent](#robo54), and includes a larger
 * [TentAsset_ClutterStatic5](#CampTent_TentAsset_ClutterStatic5)
 * [TentAsset_ShelterDestructionCollider](#CampTent_TentAsset_ShelterDestructionCollider)
 * [PositionRef_FrontExitMarker](#CampTent_PositionRef_FrontExitMarker)
+* [PositionRef_SpouseLieDownFurniture](#CampTent_PositionRef_SpouseLieDownFurniture)
 * [PositionRef_Shelter](#CampTent_PositionRef_Shelter)
 * [PositionRef_Ward](#CampTent_PositionRef_Ward)
 * [PositionRef_Lantern1](#CampTent_PositionRef_Lantern1)
@@ -487,6 +488,13 @@ Optional: Activator that passes its OnHit data to this object. Used to allow hit
 ##### <a name="CampTent_PositionRef_FrontExitMarker"></a>`ObjectReference` PositionRef_FrontExitMarker
 
 Optional: Position reference of marker to move the player to when exiting a small tent. 
+
+
+
+***
+##### <a name="CampTent_PositionRef_SpouseLieDownFurniture"></a>`ObjectReference` PositionRef_SpouseLieDownFurniture
+
+Required: The spouse's lying down furniture position reference. 
 
 
 
