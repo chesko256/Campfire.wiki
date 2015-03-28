@@ -4,6 +4,7 @@ This script controls all tent behavior. Attach this script to an Activator which
 
 #### Properties
 * [Setting_BedRollScale](#CampTent_Setting_BedRollScale)
+* [Setting_BedRollScale](#CampTent_Setting_BedRollScale)
 * [RequiredPositionRef_PlayerBed](#CampTent_RequiredPositionRef_PlayerBed)
 * [RequiredPositionRef_SitFurniture](#CampTent_RequiredPositionRef_SitFurniture)
 * [RequiredPositionRef_LieDownFurniture](#CampTent_RequiredPositionRef_LieDownFurniture)
@@ -50,6 +51,13 @@ This script controls all tent behavior. Attach this script to an Activator which
 ##### <a name="CampTent_Setting_BedRollScale"></a>`Float` Setting_BedRollScale
 
 Optional: The scale to render the player's and follower's bed rolls. 1.0 by default. 
+
+
+
+***
+##### <a name="CampTent_Setting_BedRollScale"></a>`Float` Setting_BedRollScale
+
+Optional: The compass direction adjustment applied to the player's sitting position. 0.0 by default. 
 
 
 
