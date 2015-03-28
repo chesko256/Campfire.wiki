@@ -51,9 +51,6 @@ This script is an expanded version of [CampTent](#robo54), and includes a larger
 * [Setting_BedRollScale](#CampTent_Setting_BedRollScale)
 * [Setting_BedRollScale](#CampTent_Setting_BedRollScale)
 * [RequiredPositionRef_PlayerBed](#CampTent_RequiredPositionRef_PlayerBed)
-* [RequiredPositionRef_SitFurniture](#CampTent_RequiredPositionRef_SitFurniture)
-* [RequiredPositionRef_LieDownFurniture](#CampTent_RequiredPositionRef_LieDownFurniture)
-* [PositionRef_SpouseLieDownFurniture](#CampTent_PositionRef_SpouseLieDownFurniture)
 * [TentAsset_ShelterModel](#CampTent_TentAsset_ShelterModel)
 * [TentAsset_ShelterModelExterior](#CampTent_TentAsset_ShelterModelExterior)
 * [TentAsset_ShelterModelMaterialSnow](#CampTent_TentAsset_ShelterModelMaterialSnow)
@@ -405,27 +402,6 @@ Optional: The compass direction adjustment applied to the player's sitting posit
 ##### <a name="CampTent_RequiredPositionRef_PlayerBed"></a>`ObjectReference` RequiredPositionRef_PlayerBed
 
 Required: The player's bed roll (main interactible) position reference. 
-
-
-
-***
-##### <a name="CampTent_RequiredPositionRef_SitFurniture"></a>`ObjectReference` RequiredPositionRef_SitFurniture
-
-Required: The player's sitting furniture position reference. 
-
-
-
-***
-##### <a name="CampTent_RequiredPositionRef_LieDownFurniture"></a>`ObjectReference` RequiredPositionRef_LieDownFurniture
-
-Required: The player's lying down furniture position reference. 
-
-
-
-***
-##### <a name="CampTent_PositionRef_SpouseLieDownFurniture"></a>`ObjectReference` PositionRef_SpouseLieDownFurniture
-
-Required: The spouse's lying down furniture position reference. 
 
 
 
