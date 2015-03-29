@@ -62,6 +62,7 @@ This script is an expanded version of [CampTent](#robo54), and includes a larger
 * [TentAsset_ClutterStatic5](#CampTent_TentAsset_ClutterStatic5)
 * [TentAsset_ShelterDestructionCollider](#CampTent_TentAsset_ShelterDestructionCollider)
 * [PositionRef_FrontExitMarker](#CampTent_PositionRef_FrontExitMarker)
+* [PositionRef_AnimalLayDownMarker](#CampTent_PositionRef_AnimalLayDownMarker)
 * [PositionRef_Shelter](#CampTent_PositionRef_Shelter)
 * [PositionRef_Ward](#CampTent_PositionRef_Ward)
 * [PositionRef_Lantern1](#CampTent_PositionRef_Lantern1)
@@ -479,6 +480,13 @@ Optional: Activator that passes its OnHit data to this object. Used to allow hit
 ##### <a name="CampTent_PositionRef_FrontExitMarker"></a>`ObjectReference` PositionRef_FrontExitMarker
 
 Optional: Position reference of marker to move the player to when exiting a small tent. 
+
+
+
+***
+##### <a name="CampTent_PositionRef_AnimalLayDownMarker"></a>`ObjectReference` PositionRef_AnimalLayDownMarker
+
+Optional: Position reference of marker that animals will lie down at. 
 
 
 
