@@ -39,7 +39,7 @@ The `CampPlaceableObjectEx` script is an expanded version of CampPlaceableObject
 * [PositionRef_ExtraLight1](#CampPlaceableObjectEx_PositionRef_ExtraLight1)
 * [PositionRef_ExtraLight2](#CampPlaceableObjectEx_PositionRef_ExtraLight2)
 * [PositionRef_ExtraLight3](#CampPlaceableObjectEx_PositionRef_ExtraLight3)
-* [PositionRef_CenterObjectOverride](#CampPlaceableObjectEx_PositionRef_CenterObjectOverride)
+* [RequiredPositionRef_CenterObject](#CampPlaceableObjectEx_RequiredPositionRef_CenterObject)
 
 #### Inherited Properties
 * [Camp_PlaceableObjectBase_Required_InventoryItem](#_Camp_PlaceableObjectBase_Required_InventoryItem)
@@ -300,9 +300,9 @@ Optional: Extra Light object position reference.
 
 
 ***
-##### <a name="CampPlaceableObjectEx_PositionRef_CenterObjectOverride"></a>`ObjectReference` PositionRef_CenterObjectOverride
+##### <a name="CampPlaceableObjectEx_RequiredPositionRef_CenterObject"></a>`ObjectReference` RequiredPositionRef_CenterObject
 
-Optional: Set this to specify a different object as the one which all other objects "orbit" when rotated. Uses this object if left blank. 
+Required: Set this to specify the position reference of the object that all other objects "orbit" when rotated. 
 
 
 

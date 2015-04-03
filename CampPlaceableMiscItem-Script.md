@@ -9,6 +9,9 @@ Attach this script to a Misc Item that represents the inventory item of a Placea
 * [consumable_misc_item](#CampPlaceableMiscItem_consumable_misc_item)
 * [consumable_cost](#CampPlaceableMiscItem_consumable_cost)
 * [necessary_perk](#CampPlaceableMiscItem_necessary_perk)
+* [consumable_ingredient_name](#CampPlaceableMiscItem_consumable_ingredient_name)
+* [consumable_ingredient_name](#CampPlaceableMiscItem_consumable_ingredient_name)
+* [consumable_ingredient_name](#CampPlaceableMiscItem_consumable_ingredient_name)
 
 ### Properties
 ##### <a name="CampPlaceableMiscItem_Required_placement_indicator"></a>`Activator` Required_placement_indicator
@@ -49,6 +52,27 @@ Optional: How many of the ingredients or misc items that will be consumed when t
 ##### <a name="CampPlaceableMiscItem_necessary_perk"></a>`Perk` necessary_perk
 
 Optional: A perk required to use / place this item. 
+
+
+
+***
+##### <a name="CampPlaceableMiscItem_consumable_ingredient_name"></a>`string` consumable_ingredient_name
+
+Optional: The name of any required ingredient. Used if user does not have SKSE installed. 
+
+
+
+***
+##### <a name="CampPlaceableMiscItem_consumable_ingredient_name"></a>`string` consumable_ingredient_name
+
+Optional: The name of any required misc item. Used if user does not have SKSE installed. 
+
+
+
+***
+##### <a name="CampPlaceableMiscItem_consumable_ingredient_name"></a>`string` consumable_ingredient_name
+
+Optional: The name of any required perk. Used if user does not have SKSE installed. 
 
 
 
