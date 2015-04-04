@@ -19,40 +19,56 @@
 ***
 ##### <a name="CampUsableMiscItem_furniture_to_use"></a>`Furniture` furniture_to_use
 
+Required: The furniture that will spawn and immediately be used by the player when using this item. 
+
 
 
 ***
 ##### <a name="CampPlaceableMiscItem_consumable_ingredient"></a>`Ingredient` consumable_ingredient
+
+Optional: An ingredient that is needed and consumed when using / placing this item. Fill only the ingredient or the misc item property. 
 
 
 
 ***
 ##### <a name="CampPlaceableMiscItem_consumable_misc_item"></a>`MiscObject` consumable_misc_item
 
+Optional: A misc item that is needed and consumed when using / placing this item. Fill only the ingredient or the misc item property. 
+
 
 
 ***
 ##### <a name="CampPlaceableMiscItem_consumable_cost"></a>`int` consumable_cost
+
+Optional: How many of the ingredients or misc items that will be consumed when this item is used / placed. 
 
 
 
 ***
 ##### <a name="CampPlaceableMiscItem_necessary_perk"></a>`Perk` necessary_perk
 
-
-
-***
-##### <a name="CampPlaceableMiscItem_consumable_ingredient_name"></a>`string` consumable_ingredient_name
+Optional: A perk required to use / place this item. 
 
 
 
 ***
 ##### <a name="CampPlaceableMiscItem_consumable_ingredient_name"></a>`string` consumable_ingredient_name
 
+Optional: The name of any required ingredient. Used if user does not have SKSE installed. 
+
 
 
 ***
 ##### <a name="CampPlaceableMiscItem_consumable_ingredient_name"></a>`string` consumable_ingredient_name
+
+Optional: The name of any required misc item. Used if user does not have SKSE installed. 
+
+
+
+***
+##### <a name="CampPlaceableMiscItem_consumable_ingredient_name"></a>`string` consumable_ingredient_name
+
+Optional: The name of any required perk. Used if user does not have SKSE installed. 
 
 
 
