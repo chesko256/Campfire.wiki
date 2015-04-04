@@ -3,6 +3,7 @@ _Extends **ObjectReference**_
 Attach this script to a Misc Item that represents the inventory item of a Placeable Object.
 
 #### Properties
+* [Required_this_item](#CampPlacementIndicator_Required_this_item)
 * [Required_placement_indicator](#CampPlaceableMiscItem_Required_placement_indicator)
 * [z_angle_offset](#CampPlaceableMiscItem_z_angle_offset)
 * [consumable_ingredient](#CampPlaceableMiscItem_consumable_ingredient)
@@ -14,6 +15,13 @@ Attach this script to a Misc Item that represents the inventory item of a Placea
 * [consumable_ingredient_name](#CampPlaceableMiscItem_consumable_ingredient_name)
 
 ### Properties
+##### <a name="CampPlacementIndicator_Required_this_item"></a>`MiscObject` Required_this_item
+
+Required: This inventory item, the object this script is attached to. 
+
+
+
+***
 ##### <a name="CampPlaceableMiscItem_Required_placement_indicator"></a>`Activator` Required_placement_indicator
 
 Required: The object that will indicate to the player where to place this item. 

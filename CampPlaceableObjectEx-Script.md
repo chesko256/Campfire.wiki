@@ -42,7 +42,6 @@ The `CampPlaceableObjectEx` script is an expanded version of CampPlaceableObject
 * [RequiredPositionRef_CenterObject](#CampPlaceableObjectEx_RequiredPositionRef_CenterObject)
 
 #### Inherited Properties
-* [Camp_PlaceableObjectBase_Required_InventoryItem](#_Camp_PlaceableObjectBase_Required_InventoryItem)
 * [Camp_PlaceableObjectBase_Setting_StartUpRotation](#_Camp_PlaceableObjectBase_Setting_StartUpRotation)
 * [Camp_PlaceableObjectBase_Setting_Flammable](#_Camp_PlaceableObjectBase_Setting_Flammable)
 
@@ -307,13 +306,6 @@ Required: Set this to specify the position reference of the object that all othe
 
 
 ### Inherited Properties
-##### <a name="_Camp_PlaceableObjectBase_Required_InventoryItem"></a>`MiscObject` Required_InventoryItem
-
-Required: The item the player obtains when picking up this object. 
-
-
-
-***
 ##### <a name="_Camp_PlaceableObjectBase_Setting_StartUpRotation"></a>`Float` Setting_StartUpRotation
 
 Optional: The amount, in degrees, to rotate on the Z axis on start-up. 

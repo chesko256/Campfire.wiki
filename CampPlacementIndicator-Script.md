@@ -3,7 +3,6 @@
 #### Properties
 * [Required_furniture_to_place](#CampPlacementIndicator_Required_furniture_to_place)
 * [Required_activator_to_place](#CampPlacementIndicator_Required_activator_to_place)
-* [Required_inventory_item](#CampPlacementIndicator_Required_inventory_item)
 * [height_adjustment](#CampPlacementIndicator_height_adjustment)
 * [z_angle_adjustment](#CampPlacementIndicator_z_angle_adjustment)
 * [snap_to_terrain](#CampPlacementIndicator_snap_to_terrain)
@@ -20,13 +19,6 @@ Required: The Furniture object to place with this indicator. Fill only the furni
 ##### <a name="CampPlacementIndicator_Required_activator_to_place"></a>`Activator` Required_activator_to_place
 
 Required: The Activator object to place with this indicator. Fill only the furniture or the activator, not both. 
-
-
-
-***
-##### <a name="CampPlacementIndicator_Required_inventory_item"></a>`MiscObject` Required_inventory_item
-
-Required: The Misc Item that starts this placement indicator. 
 
 
 
