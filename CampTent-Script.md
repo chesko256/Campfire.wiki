@@ -47,10 +47,14 @@ This script controls all tent behavior. Attach this script to an Activator which
 ### Properties
 ##### <a name="CampTent_Setting_BedRollScale"></a>`Float` Setting_BedRollScale
 
+Optional: The scale to render the player's and follower's bed rolls. 1.0 by default. 
+
 
 
 ***
 ##### <a name="CampTent_Setting_BedRollScale"></a>`Float` Setting_BedRollScale
+
+Optional: The compass direction adjustment applied to the player's sitting position. 0.0 by default. 
 
 
 
@@ -62,170 +66,238 @@ This script controls all tent behavior. Attach this script to an Activator which
 ***
 ##### <a name="CampTent_TentAsset_ShelterModel"></a>`Static` TentAsset_ShelterModel
 
+Optional: The tent static object. 
+
 
 
 ***
 ##### <a name="CampTent_TentAsset_ShelterModelExterior"></a>`Static` TentAsset_ShelterModelExterior
+
+Optional: The tent static object exterior (for use with Toggle View feature). 
 
 
 
 ***
 ##### <a name="CampTent_TentAsset_ShelterModelMaterialSnow"></a>`Static` TentAsset_ShelterModelMaterialSnow
 
+Optional: The tent (ShelterModel or ShelterModelExterior) with snow directional shader applied. 
+
 
 
 ***
 ##### <a name="CampTent_TentAsset_ShelterModelMaterialAsh"></a>`Static` TentAsset_ShelterModelMaterialAsh
+
+Optional: The tent (ShelterModel or ShelterModelExterior) with ash directional shader applied (use _Camp_AshMaterialSolstheim1P_2 instead of a direct dependency on Dragonborn.esm) 
 
 
 
 ***
 ##### <a name="CampTent_TentAsset_ClutterStatic1"></a>`Static` TentAsset_ClutterStatic1
 
+Optional: A static to place in or around the tent. 
+
 
 
 ***
 ##### <a name="CampTent_TentAsset_ClutterStatic2"></a>`Static` TentAsset_ClutterStatic2
+
+Optional: A static to place in or around the tent. 
 
 
 
 ***
 ##### <a name="CampTent_TentAsset_ClutterStatic3"></a>`Static` TentAsset_ClutterStatic3
 
+Optional: A static to place in or around the tent. 
+
 
 
 ***
 ##### <a name="CampTent_TentAsset_ClutterStatic4"></a>`Static` TentAsset_ClutterStatic4
+
+Optional: A static to place in or around the tent. 
 
 
 
 ***
 ##### <a name="CampTent_TentAsset_ClutterStatic5"></a>`Static` TentAsset_ClutterStatic5
 
+Optional: A static to place in or around the tent. 
+
 
 
 ***
 ##### <a name="CampTent_TentAsset_ShelterDestructionCollider"></a>`Activator` TentAsset_ShelterDestructionCollider
+
+Optional: Activator that passes its OnHit data to this object. Used to allow hitting the shelter object to destroy the tent. 
 
 
 
 ***
 ##### <a name="CampTent_PositionRef_FrontExitMarker"></a>`ObjectReference` PositionRef_FrontExitMarker
 
+Optional: Position reference of marker to move the player to when exiting a small tent. 
+
 
 
 ***
 ##### <a name="CampTent_PositionRef_AnimalLayDownMarker"></a>`ObjectReference` PositionRef_AnimalLayDownMarker
+
+Optional: Position reference of marker that animals will lie down at. 
 
 
 
 ***
 ##### <a name="CampTent_PositionRef_Shelter"></a>`ObjectReference` PositionRef_Shelter
 
+Optional: The shelter (tent, structure) position reference. 
+
 
 
 ***
 ##### <a name="CampTent_PositionRef_Ward"></a>`ObjectReference` PositionRef_Ward
+
+Optional: The ward position reference. 
 
 
 
 ***
 ##### <a name="CampTent_PositionRef_Lantern1"></a>`ObjectReference` PositionRef_Lantern1
 
+Optional: The first lantern's position reference. 
+
 
 
 ***
 ##### <a name="CampTent_PositionRef_ClutterStatic1"></a>`ObjectReference` PositionRef_ClutterStatic1
+
+Optional: Clutter position reference. 
 
 
 
 ***
 ##### <a name="CampTent_PositionRef_ClutterStatic2"></a>`ObjectReference` PositionRef_ClutterStatic2
 
+Optional: Clutter position reference. 
+
 
 
 ***
 ##### <a name="CampTent_PositionRef_ClutterStatic3"></a>`ObjectReference` PositionRef_ClutterStatic3
+
+Optional: Clutter position reference. 
 
 
 
 ***
 ##### <a name="CampTent_PositionRef_ClutterStatic4"></a>`ObjectReference` PositionRef_ClutterStatic4
 
+Optional: Clutter position reference. 
+
 
 
 ***
 ##### <a name="CampTent_PositionRef_ClutterStatic5"></a>`ObjectReference` PositionRef_ClutterStatic5
+
+Optional: Clutter position reference. 
 
 
 
 ***
 ##### <a name="CampTent_PositionRef_Player_Backpack"></a>`ObjectReference` PositionRef_Player_Backpack
 
+Optional: Position reference of player's backpack. 
+
 
 
 ***
 ##### <a name="CampTent_PositionRef_Player_Shield"></a>`ObjectReference` PositionRef_Player_Shield
+
+Optional: Position reference of player's shield. 
 
 
 
 ***
 ##### <a name="CampTent_PositionRef_Player_ShieldInterior"></a>`ObjectReference` PositionRef_Player_ShieldInterior
 
+Optional: Position reference of player's shield when in an interior (usually lying flat). 
+
 
 
 ***
 ##### <a name="CampTent_PositionRef_Player_WeaponMainHand"></a>`ObjectReference` PositionRef_Player_WeaponMainHand
+
+Optional: Position reference of player's main hand weapon. 
 
 
 
 ***
 ##### <a name="CampTent_PositionRef_Player_WeaponOffHand"></a>`ObjectReference` PositionRef_Player_WeaponOffHand
 
+Optional: Position reference of player's off hand weapon. 
+
 
 
 ***
 ##### <a name="CampTent_PositionRef_Player_WeaponTwoHand"></a>`ObjectReference` PositionRef_Player_WeaponTwoHand
+
+Optional: Position reference of player's two-handed weapon. 
 
 
 
 ***
 ##### <a name="CampTent_PositionRef_Player_WeaponBow"></a>`ObjectReference` PositionRef_Player_WeaponBow
 
+Optional: Position reference of player's bow. 
+
 
 
 ***
 ##### <a name="CampTent_PositionRef_Player_ArmorHelm"></a>`ObjectReference` PositionRef_Player_ArmorHelm
+
+Optional: Position reference of player's head gear. 
 
 
 
 ***
 ##### <a name="CampTent_PositionRef_Player_ArmorCuirass"></a>`ObjectReference` PositionRef_Player_ArmorCuirass
 
+Optional: Position reference of player's body gear. 
+
 
 
 ***
 ##### <a name="CampTent_PositionRef_Player_ArmorGauntlets"></a>`ObjectReference` PositionRef_Player_ArmorGauntlets
+
+Optional: Position reference of player's hand gear. 
 
 
 
 ***
 ##### <a name="CampTent_PositionRef_Player_ArmorBoots"></a>`ObjectReference` PositionRef_Player_ArmorBoots
 
+Optional: Position reference of player's foot gear. 
+
 
 
 ***
 ##### <a name="CampTent_PositionRef_CenterObjectOverride"></a>`ObjectReference` PositionRef_CenterObjectOverride
+
+Optional: Set this to specify a different object as the one which all other tent objects "orbit" when rotated. Uses the Shelter or Player Bed if left blank. 
 
 
 
 ### Inherited Properties
 ##### <a name="_Camp_PlaceableObjectBase_Setting_StartUpRotation"></a>`Float` Setting_StartUpRotation
 
+Optional: The amount, in degrees, to rotate on the Z axis on start-up. 
+
 
 
 ***
 ##### <a name="_Camp_PlaceableObjectBase_Setting_Flammable"></a>`bool` Setting_Flammable
+
+Optional: Whether or not this object can be destroyed by fire. 
 
 
 
