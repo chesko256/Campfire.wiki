@@ -1,7 +1,8 @@
 ## Overview
-The `CampUtil` script is the primary way most mods should interact with Campfire and contains many helpful functions. To call any of the following functions, download the SDK and in your script include the line: <pre>import CampUtil</pre> Alternatively, you can call `CampUtil.FunctionName()` without importing CampUtil.
+The `CampUtil` script is the primary way most mods should interact with Campfire and contains many helpful functions. To call any of the following functions, download the SDK and in your script include the line: <pre>import CampUtil</pre> Alternatively, you can call `CampUtil.FunctionName()` without importing CampUtil. }
 
 #### Global Functions
+* [GetAPIVersion](#CampUtil_GetAPIVersion)
 * [GetPlayerEquippedHead](#CampUtil_GetPlayerEquippedHead)
 * [GetPlayerEquippedBody](#CampUtil_GetPlayerEquippedBody)
 * [GetPlayerEquippedHands](#CampUtil_GetPlayerEquippedHands)
@@ -9,14 +10,45 @@ The `CampUtil` script is the primary way most mods should interact with Campfire
 * [GetPlayerEquippedBackpack](#CampUtil_GetPlayerEquippedBackpack)
 * [GetPlayerEquippedAmmo](#CampUtil_GetPlayerEquippedAmmo)
 * [IsRefInInterior](#CampUtil_IsRefInInterior)
+* [GetTrackedFollower](#CampUtil_GetTrackedFollower)
+* [IsTrackedFollower](#CampUtil_IsTrackedFollower)
+* [GetTrackedFollowerCount](#CampUtil_GetTrackedFollowerCount)
+* [GetTrackedAnimal](#CampUtil_GetTrackedAnimal)
+* [IsTrackedAnimal](#CampUtil_IsTrackedAnimal)
+* [GetTrackedAnimalCount](#CampUtil_GetTrackedAnimalCount)
 * [PlayerCanPlaceObjects](#CampUtil_PlayerCanPlaceObjects)
 * [IsPlayerPlacingObject](#CampUtil_IsPlayerPlacingObject)
-* [IsPlaceableObject](#CampUtil_IsPlaceableObject)
 * [LegalToCampHere](#CampUtil_LegalToCampHere)
 * [GetAreaCampingFaction](#CampUtil_GetAreaCampingFaction)
+* [GetLastUsedCampfire](#CampUtil_GetLastUsedCampfire)
+* [GetCurrentTent](#CampUtil_GetCurrentTent)
+* [IsCurrentTentWaterproof](#CampUtil_IsCurrentTentWaterproof)
+* [IsCurrentTentWarm](#CampUtil_IsCurrentTentWarm)
+* [IsCrimeToPlaceInTowns](#CampUtil_IsCrimeToPlaceInTowns)
 
 
 ### Global Functions
+#### <a name="CampUtil_GetAPIVersion"></a>GetAPIVersion
+
+Get the [CampUtil](#robo0) API version number.
+
+**Syntax**
+
+    float function GetAPIVersion() global
+
+**Parameters**
+
+None
+
+**Return Value**
+
+The [CampUtil](#robo0) API version number. This is NOT the same thing as the version number of Campfire. [CampUtil](#robo0)'s version number will increment only when changes have been made to the API itself.
+
+**Examples**
+
+    float ver = CampUtil.GetAPIVersion()
+
+***
 #### <a name="CampUtil_GetPlayerEquippedHead"></a>GetPlayerEquippedHead
 
 Gets the player's currently equipped head armor.
@@ -175,6 +207,136 @@ True if the reference is in an interior or "interior-like" cell, false otherwise
 The standard IsInInterior() function can only return whether or not the current cell is marked as an Interior. There are numerous worldspaces (such as AlftandWorld, Blackreach, BlindCliffCaveWorld, etc) that look and act like interiors, but are set as external worldspaces. This can cause IsInInterior() to return undesirable results. This function takes these known base game (and DLC) worldspaces into account when evaluating the object reference's location.
 
 ***
+#### <a name="CampUtil_GetTrackedFollower"></a>GetTrackedFollower
+
+Returns the tracked follower at the specified index.
+
+**Syntax**
+
+    Actor function GetTrackedFollower(int aiIndex) global
+
+**Parameters**
+
+-   aiIndex: The index (1 - 3) to check. Returns None if index is out of range or there
+
+is no follower filling the specified index.
+
+**Return Value**
+
+The Actor occupying this index, or None if no tracked follower in this index.
+
+**Examples**
+
+    int i = 1
+    while i < 4
+            debug.trace("Follower " + i + " is " + CampUtil.GetTrackedFollower(i))
+            i += 1
+    endWhile
+
+***
+#### <a name="CampUtil_IsTrackedFollower"></a>IsTrackedFollower
+
+Whether or not this actor is a tracked follower.
+
+**Syntax**
+
+    bool function IsTrackedFollower(Actor akActor) global
+
+**Parameters**
+
+-   akActor: The actor to check.
+
+**Return Value**
+
+True if this actor is a tracked follower; false if not.
+
+**Examples**
+
+    if CampUtil.IsTrackedFollower(myActor)
+            debug.trace(myActor + " is a follower!")
+    endif
+
+***
+#### <a name="CampUtil_GetTrackedFollowerCount"></a>GetTrackedFollowerCount
+
+Return the number of tracked followers.
+
+**Syntax**
+
+    int function GetTrackedFollowerCount() global
+
+**Parameters**
+
+None
+
+**Return Value**
+
+The number of followers currently being tracked, from 0 to 3.
+
+**Examples**
+
+    debug.trace("I have " + CampUtil.GetTrackedFollowerCount() + " followers.")
+
+***
+#### <a name="CampUtil_GetTrackedAnimal"></a>GetTrackedAnimal
+
+Returns the tracked animal in the player's service.
+
+**Syntax**
+
+    Actor function GetTrackedAnimal() global
+
+**Parameters**
+
+None
+
+**Return Value**
+
+The tracked animal Actor currently in the player's service, or None if no animal currently following the player.
+
+**Examples**
+
+    debug.trace("My dog is " + CampUtil.GetTrackedAnimal())
+
+***
+#### <a name="CampUtil_IsTrackedAnimal"></a>IsTrackedAnimal
+
+Whether or not the Actor is a tracked animal.
+
+**Syntax**
+
+    bool function IsTrackedAnimal(Actor akActor) global
+
+**Parameters**
+
+None
+
+**Return Value**
+
+True if the Actor is a tracked animal; False if not.
+
+***
+#### <a name="CampUtil_GetTrackedAnimalCount"></a>GetTrackedAnimalCount
+
+Get the number of animals currently in the player's service.
+
+**Syntax**
+
+    int function GetTrackedAnimalCount() global
+
+**Parameters**
+
+None
+
+**Return Value**
+
+The number of animals currently being tracked, from 0 to 1.
+
+**Examples**
+
+    debug.trace("I have " + CampUtil.GetTrackedAnimalCount() + " doggies.")
+
+***
 #### <a name="CampUtil_PlayerCanPlaceObjects"></a>PlayerCanPlaceObjects
 
 Whether or not the player can currently place Placeable Objects (tents, etc).
@@ -202,8 +364,6 @@ True if the player can currently place Placeable Objects, false otherwise.
 **Notes**
 
 Reasons that this function might return false are:
-
--   The player is being attacked.
 
 -   The player is already trying to place something.
 
@@ -240,29 +400,6 @@ True if the player is currently placing a Placeable Object, false otherwise.
 
     if IsPlayerPlacingObject()
             debug.trace("The player is placing an object right now!")
-    endif
-
-***
-#### <a name="CampUtil_IsPlaceableObject"></a>IsPlaceableObject
-
-Whether or not the Form is a Placeable Object.
-
-**Syntax**
-
-    bool function IsPlaceableObject(Form akBaseObject) global
-
-**Parameters**
-
--   akBaseObject: The base object to check.
-
-**Return Value**
-
-True if the Form is a Placeable Object, false otherwise.
-
-**Examples**
-
-    if IsPlaceableObject()
-            debug.trace("The item is a placeable object.")
     endif
 
 ***
@@ -315,4 +452,97 @@ If akCenter is in an illegal camping area, returns the faction responsible for m
     if GetAreaCampingFaction() == MyCoolFaction
             debug.trace("MyCoolFaction are a bunch of facists for not letting me camp here!")
     endif
+
+***
+#### <a name="CampUtil_GetLastUsedCampfire"></a>GetLastUsedCampfire
+
+Returns the last campfire used by the player.
+
+**Syntax**
+
+    ObjectReference function GetLastUsedCampfire() global
+
+**Parameters**
+
+None
+
+**Return Value**
+
+The last campfire used by the player, or None if it no longer exists.
+
+***
+#### <a name="CampUtil_GetCurrentTent"></a>GetCurrentTent
+
+Returns the current tent being used.
+
+**Syntax**
+
+    ObjectReference function GetCurrentTent() global
+
+**Parameters**
+
+None
+
+**Return Value**
+
+The current tent being used, or None if the player is not using a tent.
+
+**Notes**
+
+Return value used as input to [IsCurrentTentWaterproof](#robo21)() and [IsCurrentTentWarm](#robo22)().
+
+***
+#### <a name="CampUtil_IsCurrentTentWaterproof"></a>IsCurrentTentWaterproof
+
+Is the current tent waterproof?
+
+**Syntax**
+
+    bool function IsCurrentTentWaterproof(ObjectReference akTent) global
+
+**Parameters**
+
+akTent: The Tent ObjectReference to check. Use the return value of [GetCurrentTent](#robo20)().
+
+**Return Value**
+
+True if the current tent is flagged as being waterproof, or false if not.
+
+***
+#### <a name="CampUtil_IsCurrentTentWarm"></a>IsCurrentTentWarm
+
+Is the current tent warm?
+
+**Syntax**
+
+    bool function IsCurrentTentWarm(ObjectReference akTent) global
+
+**Parameters**
+
+akTent: The Tent ObjectReference to check. Use the return value of [GetCurrentTent](#robo20)().
+
+**Return Value**
+
+True if the current tent is flagged as being warm, or false if not.
+
+***
+#### <a name="CampUtil_IsCrimeToPlaceInTowns"></a>IsCrimeToPlaceInTowns
+
+Is it a crime to place this base object in towns, inside owned houses, etc?
+
+**Syntax**
+
+    bool function IsCrimeToPlaceInTowns(Form akBaseObject) global
+
+**Parameters**
+
+akBaseObject: The base object to check.
+
+**Return Value**
+
+True if the Form is illegal to place in settled areas, or False if not.
+
+**Notes**
+
+This function returns true or false without regard to the current legality setting.
 
