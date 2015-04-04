@@ -14,6 +14,8 @@
 ### Properties
 ##### <a name="CampUsableMiscItem_activator_to_use"></a>`Activator` activator_to_use
 
+The activator that will spawn and immediately be used by the player when using this item. 
+
 
 
 ***
