@@ -25,4 +25,3 @@ CampTentEx
 CampTentShelterCollider   
 CampUsableMiscItem   
 CampUsableObject   
-CampUtil   
