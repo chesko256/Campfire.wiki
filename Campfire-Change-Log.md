@@ -3,6 +3,14 @@ C A M P F I R E
 
 **For The Elder Scrolls V: Skyrim**
 
+## Campfire 1.10 SE
+
+- Burlap, Linen, and Hide cloaks are temporarily unavailable due to some mesh issues I'm working through.
+- Backpacks are temporarily unavailable. I have a surprise in store for these, though :) More very soon.
+- Survival Skill: Instincts does not highlight Flora in the world; it still highlights creatures and the dead / undead.
+- Any features that relied on the SkyUI MCM, such as hotkeys and Settings Profiles, are not available.
+- Everything else should be fully intact from the original Skyrim version. Enjoy!
+
 ## Campfire 1.9.1
 
 Upgrade Instructions
