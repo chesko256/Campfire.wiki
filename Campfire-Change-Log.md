@@ -3,6 +3,10 @@ C A M P F I R E
 
 **For The Elder Scrolls V: Skyrim**
 
+## Campfire 1.10.1 SE
+
+- Cloaks and backpacks have been re-added.
+
 ## Campfire 1.10 SE
 
 - Burlap, Linen, and Hide cloaks are temporarily unavailable due to some mesh issues I'm working through.
