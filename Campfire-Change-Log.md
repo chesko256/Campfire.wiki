@@ -5,7 +5,7 @@ C A M P F I R E
 
 ## Campfire 1.10.1 SE
 
-- Cloaks and backpacks have been re-added.
+- Cloaks and backpacks have been re-added. Huge thanks to Ousinus on Nexus Mods for helping me fix this!
 
 ## Campfire 1.10 SE
 
