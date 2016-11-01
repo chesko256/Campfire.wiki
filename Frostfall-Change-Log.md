@@ -10,7 +10,7 @@ E-mail - chesko.tesmod@gmail.com
 
 This changelog is mainly for posterity purposes. This mod has evolved a lot in the amount of time it's been in development. Read on only if you enjoy watching me change my mind many, many times.
 
-## Frostfall 3.3.1
+## Frostfall 3.3.1 (Unreleased)
 
 ### Features
 - First unified release of Frostfall on Classic Skyrim and Special Edition.
