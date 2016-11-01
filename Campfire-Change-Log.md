@@ -3,6 +3,19 @@ C A M P F I R E
 
 **For The Elder Scrolls V: Skyrim**
 
+## Campfire 1.10.2 (Unreleased)
+
+- First unified release of Campfire on Classic Skyrim and Special Edition.
+- Added "Quick" Campfire Building setting.
+ - This setting skips the starting fuel, tinder, and lighting process of campfire building.
+ - When using Quick building, campfires cost 4 deadwood or firewood to place, and spawn automatically lit. It starts as a "Crackling" campfire.
+ - You will be prompted if you want to use "Quick" or "Realistic" when building a campfire for the first time. "Realistic" works as campfires have historically, with tinder, lighting, etc.
+ - You can put the campfire out with Frost magic, and relight the campfire with Fire magic, bashing it with a torch, or clicking on it and selecting "Relight".
+ - You can upgrade the campfire to a Roaring campfire.
+ - If the campfire burns out when using Quick building, it immediately disappears; you can't "start over". To get another campfire, make a new one.
+ - You still gain Camping skill progress when using Quick building.
+ - You will be unable to harvest branches, create tinder, or create kindling when using Quick building, as those items no longer serve a purpose under this mode.
+
 ## Campfire 1.10.1 SE
 
 - Cloaks and backpacks have been re-added. Huge thanks to Ousinus on Nexus Mods for helping me fix this!
