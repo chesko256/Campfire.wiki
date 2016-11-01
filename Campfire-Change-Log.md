@@ -5,6 +5,8 @@ C A M P F I R E
 
 ## Campfire 1.10.2 (Unreleased)
 
+### Features
+
 - First unified release of Campfire on Classic Skyrim and Special Edition.
 - Added "Quick" Campfire Building setting.
  - This setting skips the starting fuel, tinder, and lighting process of campfire building.
@@ -15,6 +17,10 @@ C A M P F I R E
  - If the campfire burns out when using Quick building, it immediately disappears; you can't "start over". To get another campfire, make a new one.
  - You still gain Camping skill progress when using Quick building.
  - You will be unable to harvest branches, create tinder, or create kindling when using Quick building, as those items no longer serve a purpose under this mode.
+
+### Bug Fixes
+
+- Fixed several mesh and texture bugs on backpacks.
 
 ## Campfire 1.10.1 SE
 
