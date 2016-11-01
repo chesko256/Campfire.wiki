@@ -20,6 +20,7 @@ This changelog is mainly for posterity purposes. This mod has evolved a lot in t
  - Use this power to customize the protection of your equipment, and view the protection of your current gear.
 - Endurance skill now progresses faster.
 - Added support for mod authors to add injected keywords in order to provide default Frostfall protection for their gear. See [this page](http://skyrimsurvival.com/home/frostfall/armor-compatibility/) for more info.
+- Most of the "log" campfires found at existing campsites in the world now output more heat.
 
 ### Bug Fixes
 - Fixed a bug where waiting in a frigid environment could kill / incapacitate you.
