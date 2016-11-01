@@ -10,6 +10,24 @@ E-mail - chesko.tesmod@gmail.com
 
 This changelog is mainly for posterity purposes. This mod has evolved a lot in the amount of time it's been in development. Read on only if you enjoy watching me change my mind many, many times.
 
+## Frostfall 3.3.1
+
+### Features
+- First unified release of Frostfall on Classic Skyrim and Special Edition.
+- Re-added Conjured Cloak spells.
+- **(Special Edition / Fallback Mode)** Inspect Equipment power was added.
+ - Use this power to customize the protection of your equipment, and view the protection of your current gear.
+- Endurance skill now progresses faster.
+
+### Bug Fixes
+- Fixed a bug where waiting in a frigid environment could kill / incapacitate you.
+- **(Special Edition / Fallback Mode)** Improved the accuracy of the total Warmth and Coverage message.
+- **(Special Edition / Fallback Mode)** Reduced how often the total Warmth and Coverage message appears.
+- Fixed a bug where a lit fireplace in POISnowy02 was not acting as a heat source.
+- **(Special Edition)** Fixed a bug where a flow shader was not being applied correctly outside of Riverwood.
+- **(Special Edition / Fallback Mode)** Fixed an issue where Frost Resistance was not affecting Warmth correctly.
+
+
 ## Frostfall 3.3 SE
 
 - Conjured Cloaks are temporarily unavailable due to some mesh issues I'm working through.
