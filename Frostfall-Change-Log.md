@@ -14,6 +14,7 @@ This changelog is mainly for posterity purposes. This mod has evolved a lot in t
 
 ### Features
 - First unified release of Frostfall on Classic Skyrim and Special Edition.
+- Removed C#-based installer on PC, in favor of a more standard XML FOMOD installer.
 - Re-added Conjured Cloak spells.
 - **(Special Edition / Fallback Mode)** Inspect Equipment power was added.
  - Use this power to customize the protection of your equipment, and view the protection of your current gear.
