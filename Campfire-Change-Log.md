@@ -22,7 +22,7 @@ C A M P F I R E
 
 ### Bug Fixes
 
-- Fixed several mesh and texture bugs on backpacks.
+- Fixed a texture bug on backpacks with no amulet attached.
 
 ## Campfire 1.10.1 SE
 
