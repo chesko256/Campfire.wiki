@@ -23,6 +23,7 @@ C A M P F I R E
 ### Bug Fixes
 
 - Fixed a texture bug on backpacks with no amulet attached.
+- Fixed a delay when putting out a campfire. Campfires are now put out instantly.
 
 ## Campfire 1.10.1 SE
 
