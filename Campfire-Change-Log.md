@@ -18,6 +18,8 @@ C A M P F I R E
  - You still gain Camping skill progress when using Quick building.
  - You will be unable to harvest branches, create tinder, or create kindling when using Quick building, as those items no longer serve a purpose under this mode.
 
+- Added cloak recipes to tanning racks in order to make them more discoverable.
+
 ### Bug Fixes
 
 - Fixed several mesh and texture bugs on backpacks.
