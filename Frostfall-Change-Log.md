@@ -23,7 +23,6 @@ This changelog is mainly for posterity purposes. This mod has evolved a lot in t
 - Most of the "log" campfires found at existing campsites in the world now output more heat.
 - Added a tutorial for Warmth and Coverage.
 - Added a tutorial about the importance of shelter near your fire.
-- Your exposure and wetness are now displayed when using your tent.
 
 ### Bug Fixes
 - Fixed a bug where waiting in a frigid environment could kill / incapacitate you.
