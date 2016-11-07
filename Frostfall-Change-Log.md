@@ -18,7 +18,7 @@ This changelog is mainly for posterity purposes. This mod has evolved a lot in t
 - Re-added Conjured Cloak spells.
 - **(Special Edition / Fallback Mode)** Inspect Equipment power was added.
  - Use this power to customize the protection of your equipment, and view the protection of your current gear.
-- Endurance skill now progresses faster.
+- Endurance skill now progresses 25% faster.
 - Added support for mod authors to add injected keywords in order to provide default Frostfall protection for their gear. See [this page](http://skyrimsurvival.com/home/frostfall/armor-compatibility/) for more info.
 - Most of the "log" campfires found at existing campsites in the world now output more heat.
 - Added a tutorial for Warmth and Coverage.
