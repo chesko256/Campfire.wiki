@@ -3,6 +3,13 @@ C A M P F I R E
 
 **For The Elder Scrolls V: Skyrim**
 
+## Campfire 1.10.3 (Unreleased)
+
+### Features
+
+- Added an option to "Uninstall" Campfire from Options: Campfire. This will destroy any tents or campfires placed in the world.
+- Your exposure and wetness are now displayed when using your tent. It will also note if you are being warmed by a nearby fire.
+
 ## Campfire 1.10.2
 
 ### Features
