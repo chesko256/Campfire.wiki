@@ -7,7 +7,7 @@ C A M P F I R E
 
 ### Features
 
-- Added an option to "Uninstall" Campfire from Options: Campfire. This will destroy any tents or campfires placed in the world.
+- **(Special Edition)** Added an option to "Uninstall" Campfire from Options: Campfire. This will destroy any tents or campfires placed in the world. Note that this will only work on new games. If you are experiencing a "Save game corrupted" issue when uninstalling Campfire on an existing save game, using this option will not fix the problem.
 - Your exposure and wetness are now displayed when using your tent. It will also note if you are being warmed by a nearby fire.
 
 ## Campfire 1.10.2
