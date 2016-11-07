@@ -26,6 +26,7 @@ This changelog is mainly for posterity purposes. This mod has evolved a lot in t
 
 ### Bug Fixes
 - Fixed a bug where waiting in a frigid environment could kill / incapacitate you.
+- **(Special Edition / Fallback Mode)** Disabling Full Screen Effects via Options: Frostfall will now also remove any existing full screen effects currently running.
 - **(Special Edition / Fallback Mode)** Fixed numerous bugs related to the amount of protection that equipment grants.
 - **(Special Edition / Fallback Mode)** Greatly increased how fast the system detects new worn clothing.
 - **(Special Edition / Fallback Mode)** Improved the accuracy of the total Warmth and Coverage message.
