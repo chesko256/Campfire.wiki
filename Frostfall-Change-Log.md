@@ -15,7 +15,7 @@ This changelog is mainly for posterity purposes. This mod has evolved a lot in t
 ### Features
 - First unified release of Frostfall on Classic Skyrim and Special Edition.
 - Removed C#-based installer on PC, in favor of a more standard XML FOMOD installer.
-- Re-added Conjured Cloak spells.
+- Re-added Conjured Cloak spells and made their spell tomes and scrolls acquirable once again.
 - **(Special Edition / Fallback Mode)** When equipping gear, the "grade" of the protection is now displayed alongside the number. (i.e. "Body gear: Good warmth (140), Fair coverage (54).") This should help with comparing different sets of gear.
 - **(Special Edition / Fallback Mode)** Inspect Equipment power was added.
  - Use this power to customize the protection of your equipment, and view the protection of your current gear.
@@ -26,7 +26,9 @@ This changelog is mainly for posterity purposes. This mod has evolved a lot in t
 - Added a tutorial about the importance of shelter near your fire.
 
 ### Bug Fixes
+- Fixed an issue where selecting "Quit to Main Menu" would crash the game to the desktop / Xbox One home screen.
 - Fixed a bug where waiting in a frigid environment could kill / incapacitate you.
+- Re-enabled the spell tomes for Conjured Shelter in the world, which were erroneously disabled after the release of 3.3.
 - **(Special Edition / Fallback Mode)** Disabling Full Screen Effects via Options: Frostfall will now also remove any existing full screen effects currently running.
 - **(Special Edition / Fallback Mode)** Fixed numerous bugs related to the amount of protection that equipment grants.
 - **(Special Edition / Fallback Mode)** Greatly increased how fast the system detects new worn clothing.
