@@ -16,7 +16,7 @@ This changelog is mainly for posterity purposes. This mod has evolved a lot in t
 - First unified release of Frostfall on Classic Skyrim and Special Edition.
 - Removed C#-based installer on PC, in favor of a more standard XML FOMOD installer.
 - Re-added Conjured Cloak spells and made their spell tomes and scrolls acquirable once again.
-- **(Special Edition / Fallback Mode)** When equipping gear, the "grade" of the protection is now displayed alongside the number. (i.e. "Body gear: Good warmth (140), Fair coverage (54).") This should help with comparing different sets of gear.
+- **(Special Edition / Fallback Mode)** When equipping gear, the "grade" of the protection is now displayed alongside the number. (i.e. "Provides good warmth (140)and fair coverage (54).") This should help with comparing different sets of gear.
 - **(Special Edition / Fallback Mode)** Inspect Equipment power was added.
  - Use this power to customize the protection of your equipment, and view the protection of your current gear.
 - Endurance skill now progresses 25% faster.
