@@ -38,6 +38,7 @@ This changelog is mainly for posterity purposes. This mod has evolved a lot in t
 - **(Special Edition)** Fixed a bug where a flow shader was not being applied correctly outside of Riverwood.
 - **(Special Edition / Fallback Mode)** Fixed an issue where Frost Resistance was not affecting Warmth correctly.
 - Fixed several ITM errors.
+- Moved Frostfall's testing suite outside of the Frostfall plugin, in order to avoid erroneous tests from starting. (Seen as "Starting End to End Clothing Tests" message)
 
 
 ## Frostfall 3.3 SE
