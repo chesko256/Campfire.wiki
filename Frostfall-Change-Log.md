@@ -14,16 +14,19 @@ This changelog is mainly for posterity purposes. This mod has evolved a lot in t
 
 ### Features
 - First unified release of Frostfall on Classic Skyrim and Special Edition.
-- Removed C#-based installer on PC, in favor of a more standard XML FOMOD installer.
 - Re-added Conjured Cloak spells and made their spell tomes and scrolls acquirable once again.
 - **(Special Edition / Fallback Mode)** When equipping gear, the "grade" of the protection is now displayed alongside the number. (i.e. "Provides good warmth (140)and fair coverage (54).") This should help with comparing different sets of gear.
 - **(Special Edition / Fallback Mode)** Inspect Equipment power was added.
  - Use this power to customize the protection of your equipment, and view the protection of your current gear.
-- Endurance skill now progresses 25% faster.
 - Added support for mod authors to add injected keywords in order to provide default Frostfall protection for their gear. See [this page](http://skyrimsurvival.com/home/frostfall/armor-compatibility/) for more info.
-- Most of the "log" campfires found at existing campsites in the world now output more heat.
 - Added a tutorial for Warmth and Coverage.
 - Added a tutorial about the importance of shelter near your fire.
+
+### Changes
+- Removed C#-based installer on PC, in favor of a more standard XML FOMOD installer.
+- Endurance skill now progresses 25% faster.
+- Most of the "log" campfires found at existing campsites in the world now output more heat.
+- "Cloth" cloaks now grant 20 warmth and 20 coverage (up from 12 and 12).
 
 ### Bug Fixes
 - Fixed an issue where selecting "Quit to Main Menu" would crash the game to the desktop / Xbox One home screen.
