@@ -8,7 +8,9 @@ C A M P F I R E
 ### Features
 
 - **(Special Edition)** Added an option to "Uninstall" Campfire from Options: Campfire. This will destroy any tents or campfires placed in the world. Note that this will only work on new games. If you are experiencing a "Save game corrupted" issue when uninstalling Campfire on an existing save game, using this option will not fix the problem.
-- Your exposure and wetness are now displayed when using your tent. It will also note if you are being warmed by a nearby fire.
+- **(Frostfall)** Your exposure and wetness are now displayed when using your tent. It will also note if you are being warmed by a nearby fire.
+- The striking stone / sparks animation now plays for a short time when using Quick campfire lighting mode.
+- You can now acquire branches once again when Quick campfire lighting mode is enabled.
 
 ## Campfire 1.10.2
 
