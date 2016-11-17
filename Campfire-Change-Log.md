@@ -3,7 +3,7 @@ C A M P F I R E
 
 **For The Elder Scrolls V: Skyrim**
 
-## Campfire 1.10.3 (Unreleased)
+## Campfire 1.10.3
 
 ### Features
 
