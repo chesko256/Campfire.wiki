@@ -10,8 +10,6 @@ E-mail - chesko.tesmod@gmail.com
 
 This changelog is mainly for posterity purposes. This mod has evolved a lot in the amount of time it's been in development. Read on only if you enjoy watching me change my mind many, many times.
 
-## Frostfall 3.3.1 (Unreleased)
-
 ### Features
 - First unified release of Frostfall on Classic Skyrim and Special Edition.
 - Re-added Conjured Cloak spells and made their spell tomes and scrolls acquirable once again.
@@ -31,8 +29,9 @@ This changelog is mainly for posterity purposes. This mod has evolved a lot in t
 
 ### Bug Fixes
 - Fixed an issue where selecting "Quit to Main Menu" would crash the game to the desktop / Xbox One home screen.
-- Fixed a bug where waiting in a frigid environment could kill / incapacitate you.
+- Fixed a bug where waiting in a frigid environment or traveling to a cold environment (via Fast Travel, carriage, etc) could kill / incapacitate you.
 - Re-enabled the spell tomes for Conjured Shelter in the world, which were erroneously disabled after the release of 3.3.
+- **(Special Edition / Fallback Mode)** Fixed an issue where equipment was no longer detected properly after disabling and re-enabling Frostfall in-game.
 - **(Special Edition / Fallback Mode)** Disabling Full Screen Effects via Options: Frostfall will now also remove any existing full screen effects currently running.
 - **(Special Edition / Fallback Mode)** Fixed numerous bugs related to the amount of protection that equipment grants.
 - **(Special Edition / Fallback Mode)** Greatly increased how fast the system detects new worn clothing.
