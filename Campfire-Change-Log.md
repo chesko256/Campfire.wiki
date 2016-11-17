@@ -6,10 +6,11 @@ C A M P F I R E
 ## Campfire 1.10.3
 
 ### Features
-
-- **(Special Edition)** Added an option to "Uninstall" Campfire from Options: Campfire. This will destroy any tents or campfires placed in the world. Note that this will only work on new games. If you are experiencing a "Save game corrupted" issue when uninstalling Campfire on an existing save game, using this option will not fix the problem.
 - **(Frostfall)** Your exposure and wetness are now displayed when using your tent. It will also note if you are being warmed by a nearby fire.
 - You can now acquire branches once again when Quick campfire lighting mode is enabled.
+
+### Notes
+- There was an issue where Campfire could not be uninstalled after placing objects into the world and not picking them back up again using Skyrim Special Edition. After uninstallation, the game would report that the "save has been corrupted". However, following Skyrim SE's 1.2 update, I have been unable to reproduce this issue. If you run into it again, please let me know.
 
 ## Campfire 1.10.2
 
