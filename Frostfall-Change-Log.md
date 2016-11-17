@@ -28,6 +28,8 @@ This changelog is mainly for posterity purposes. This mod has evolved a lot in t
 - Endurance skill now progresses 25% faster.
 - Most of the "log" campfires found at existing campsites in the world now output more heat.
 - "Cloth" cloaks now grant 20 warmth and 20 coverage (up from 12 and 12).
+- The "Survival Skill" prefix was dropped from all of the unique powers that Frostfall adds.
+
 
 ### Bug Fixes
 - Fixed an issue where selecting "Quit to Main Menu" would crash the game to the desktop / Xbox One home screen.
