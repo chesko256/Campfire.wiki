@@ -9,6 +9,9 @@ C A M P F I R E
 - **(Frostfall)** Your exposure and wetness are now displayed when using your tent. It will also note if you are being warmed by a nearby fire.
 - You can now acquire branches once again when Quick campfire lighting mode is enabled.
 
+### Changes
+- The "Survival Skill" prefix was dropped from all of the unique powers that Campfire adds.
+
 ### Bug Fixes
 - **(Special Edition)** Plugin form version number correctly incremented to 44.
 
