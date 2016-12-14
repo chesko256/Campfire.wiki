@@ -10,6 +10,16 @@ E-mail - chesko.tesmod@gmail.com
 
 This changelog is mainly for posterity purposes. This mod has evolved a lot in the amount of time it's been in development. Read on only if you enjoy watching me change my mind many, many times.
 
+## Frostfall 3.4
+
+### Features
+- The entire peak of High Hrothgar is no longer deadly. You should no longer fear a long conversation or a drawn-out boss battle.
+
+### Bug Fixes
+- Fixed an issues where the player's exposure would not rise above ~60%.
+- Greatly reduced the number of events generated when getting hit, which should increase game stability in combat.
+
+
 ## Frostfall 3.3.1
 
 ### Features
