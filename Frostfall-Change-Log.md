@@ -13,7 +13,7 @@ This changelog is mainly for posterity purposes. This mod has evolved a lot in t
 ## Frostfall 3.4 (Unreleased)
 
 ### Features
-- The entire peak of High Hrothgar is no longer deadly. You should no longer fear a long conversation or a drawn-out battle.
+- The entire peak of High Hrothgar is no longer deadly due to cold.
 
 ### Bug Fixes
 - Fixed an issues where the player's exposure would not rise above ~60%.
