@@ -17,6 +17,7 @@ This changelog is mainly for posterity purposes. This mod has evolved a lot in t
 
 ### Bug Fixes
 - Fixed an issues where the player's exposure would not rise above ~60%.
+- Fixed an issue where running up a steep incline could cause the controller to vibrate.
 - Greatly reduced the number of events generated when getting hit, which should increase game stability in combat.
 
 
