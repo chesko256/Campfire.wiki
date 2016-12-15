@@ -16,7 +16,7 @@ This changelog is mainly for posterity purposes. This mod has evolved a lot in t
 - The entire peak of High Hrothgar is no longer deadly due to cold.
 
 ### Bug Fixes
-- Fixed an issues where the player's exposure would not rise above ~60%.
+- Fixed an issue where the player's exposure would not rise above ~60%.
 - Fixed an issue where running up a steep incline could cause the controller to vibrate.
 - Fixed an issue where using the Immortal vampire setting would not make you immune to succumbing to frigid water.
 - Greatly reduced the number of events generated when getting hit, which should increase game stability in combat.
