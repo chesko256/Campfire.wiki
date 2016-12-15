@@ -3,6 +3,12 @@ C A M P F I R E
 
 **For The Elder Scrolls V: Skyrim**
 
+## Campfire 1.11 (Unreleased)
+
+### Bug Fixes
+- Fixed an issue where campfires could not be built under certain circumstances.
+
+
 ## Campfire 1.10.3
 
 ### Features
