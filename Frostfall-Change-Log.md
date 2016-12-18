@@ -15,7 +15,7 @@ This changelog is mainly for posterity purposes. This mod has evolved a lot in t
 ### Features
 - **(Special Edition)** Exposure will now pause while you are in dialogue. This setting can be changed in Options: Frostfall. (This was historically an SKSE-only feature.)
 - The entire peak of High Hrothgar is no longer deadly due to cold.
-- Increased performance by separating certain portions of the Exposure system into a new Player Status system.
+- Increased performance of the primary Exposure system.
 
 ### Bug Fixes
 - Fixed an issue where the player's exposure would not rise above ~60%.
