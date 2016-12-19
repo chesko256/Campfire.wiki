@@ -7,6 +7,7 @@ C A M P F I R E
 
 ### Bug Fixes
 - Fixed an issue where campfires could not be built under certain circumstances.
+- Fixed issues that prevented other mod authors from being able to do everything that was intended with conjured shelters using the Campfire Dev Kit.
 
 
 ## Campfire 1.10.3
