@@ -5,6 +5,10 @@ C A M P F I R E
 
 ## Campfire 1.11 (Unreleased)
 
+### Changes
+- Quick campfire lighting was redesigned.
+ - After building the campfire ring, you must click on the ring (just like in Realistic mode). The crafting interface will allow you to build the campfire in a single step by striking a stone or using fire magic (selecting fuel and tinder is skipped, and you start with a Crackling fire). This enables Quick mode users to choose to increase their Camping or Destruction skill, depending on their choice, just like Realistic users. It also allows them to see the campfire lighting graphics (striking a stone, etc).
+
 ### Bug Fixes
 - Fixed an issue where campfires could not be built under certain circumstances.
 - Fixed issues that prevented other mod authors from being able to do everything that was intended with conjured shelters using the Campfire Dev Kit.
