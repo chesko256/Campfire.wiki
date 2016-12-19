@@ -12,6 +12,7 @@ C A M P F I R E
 
 ### Bug Fixes
 - Fixed an issue where campfires could not be built under certain circumstances.
+- Fixed an issue where the campfire lighting mode setting was not being saved to the player's settings profile.
 - Fixed issues that prevented other mod authors from being able to do everything that was intended with conjured shelters using the Campfire Dev Kit.
 
 
