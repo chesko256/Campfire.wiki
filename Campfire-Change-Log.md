@@ -7,7 +7,8 @@ C A M P F I R E
 
 ### Changes
 - Quick campfire lighting was redesigned.
- - After building the campfire ring, you must click on the ring (just like in Realistic mode). The crafting interface will allow you to build the campfire in a single step by striking a stone or using fire magic (selecting fuel and tinder is skipped, and you start with a Crackling fire). This enables Quick mode users to choose to increase their Camping or Destruction skill, depending on their choice, just like Realistic users. It also allows them to see the campfire lighting graphics (striking a stone, etc).
+ - After building the campfire ring, you must click on the ring (just like in Realistic mode). The crafting interface will allow you to build the campfire in a single step by striking a stone or using fire magic (selecting fuel and tinder is skipped, and you start with a Crackling fire). This enables Quick mode users to choose to increase their Camping or Destruction skill, depending on their choice, just like Realistic users.
+ - It allows Quick mode users to see the campfire lighting graphics (striking a stone, etc). Numerous players have reported that they missed seeing these graphics, even though they like the convenience of Quick mode. I hope this is a happy middle ground!
 
 ### Bug Fixes
 - Fixed an issue where campfires could not be built under certain circumstances.
