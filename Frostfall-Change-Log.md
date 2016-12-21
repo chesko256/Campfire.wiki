@@ -10,7 +10,7 @@ E-mail - chesko.tesmod@gmail.com
 
 This changelog is mainly for posterity purposes. This mod has evolved a lot in the amount of time it's been in development. Read on only if you enjoy watching me change my mind many, many times.
 
-## Frostfall 3.4 (Unreleased)
+## Frostfall 3.4
 
 ### Features
 - **(Special Edition)** Exposure will now pause while you are in dialogue. This setting can be changed in Options: Frostfall. (This was historically an SKSE-only feature.)
