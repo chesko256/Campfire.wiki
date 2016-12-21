@@ -17,6 +17,9 @@ This changelog is mainly for posterity purposes. This mod has evolved a lot in t
 - The entire peak of High Hrothgar is no longer deadly due to cold.
 - Increased performance of the primary Exposure system.
 
+### Changes
+- Improved compatibility with certain vampire mods like Vampiric Thirst.
+
 ### Bug Fixes
 - Fixed an issue where the player's exposure would not rise above ~60%.
 - Fixed an issue where running up a steep incline could cause the controller to vibrate.
