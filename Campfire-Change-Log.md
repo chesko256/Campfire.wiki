@@ -3,7 +3,7 @@ C A M P F I R E
 
 **For The Elder Scrolls V: Skyrim**
 
-## Campfire 1.11 (Unreleased)
+## Campfire 1.11
 
 ### Changes
 - Quick campfire lighting was redesigned.
