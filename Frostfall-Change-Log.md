@@ -16,6 +16,7 @@ This changelog is mainly for posterity purposes. This mod has evolved a lot in t
 - **(Special Edition)** Exposure will now pause while you are in dialogue. This setting can be changed in Options: Frostfall. (This was historically an SKSE-only feature.)
 - The entire peak of High Hrothgar is no longer deadly due to cold.
 - Increased performance of the primary Exposure system.
+- Other general stability and performance improvements.
 
 ### Changes
 - Improved compatibility with certain vampire mods like Vampiric Thirst.
