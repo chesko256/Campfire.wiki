@@ -14,7 +14,7 @@ This changelog is mainly for posterity purposes. This mod has evolved a lot in t
 
 ### Features
 - **(Special Edition)** Exposure will now pause while you are in dialogue. This setting can be changed in Options: Frostfall. (This was historically an SKSE-only feature.)
-- The entire peak of High Hrothgar is no longer deadly due to cold.
+- The Throat of the World is no longer deadly due to cold.
 - Increased performance of the primary Exposure system.
 - Other general stability and performance improvements.
 
@@ -27,6 +27,7 @@ This changelog is mainly for posterity purposes. This mod has evolved a lot in t
 - Fixed an issue where using the Immortal vampire setting would not make you immune to succumbing to frigid water.
 - Fixed several issues with the fireplaces of Conjured Shelters not working correctly.
 - Greatly reduced the number of events generated when getting hit, which should increase game stability in combat.
+- Fixed a recurring Papyrus log error when the exposure meter was above 80%.
 
 
 ## Frostfall 3.3.1
