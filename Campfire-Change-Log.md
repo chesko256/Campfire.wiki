@@ -12,6 +12,7 @@ C A M P F I R E
  - This also enables Quick mode users to see the campfire lighting graphics (striking a stone, etc). Numerous players have told me that they found these to be really immersive and that they missed seeing these graphics, even though they like the convenience of Quick mode. I hope this is a happy middle ground!
 
 ### Bug Fixes
+- **(Special Edition)** Fixed an issue where using Enchanting Supplies would not tell the player what ingredients were missing.
 - Fixed an issue where campfires could not be built under certain circumstances.
 - Fixed an issue where the campfire lighting mode setting was not being saved to the player's settings profile.
 - Fixed issues that prevented other mod authors from being able to do everything that was intended with conjured shelters using the Campfire Dev Kit.
