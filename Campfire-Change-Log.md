@@ -3,6 +3,12 @@ C A M P F I R E
 
 **For The Elder Scrolls V: Skyrim**
 
+## Campfire 1.12.1
+- Implemented bug fixes for Skyrim SE / Skyrim VR by Dracotorre. Thank you very much!
+  - Fixed a missing keyword issue on Campfires.
+  - Correctly set the isSpecialEdition flag.
+  - Correctly set the plugin as a master file with Form version 44.
+
 ## Campfire 1.12
 
 ### Features
